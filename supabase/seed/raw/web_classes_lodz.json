@@ -1,0 +1,137 @@
+{
+ "city": "Łódź",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "7aad850e-437b-4f03-971d-5e37000737fc",
+   "name": "Egurrola Dance Studio Łódź Manufaktura",
+   "source_url": "https://egurrola.com/lokalizacje/szkola-tanca-lodz/",
+   "classes": [
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Zabawy z Tańcem i Muzyką",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla dzieci od 3 lat."
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Balet",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Taniec nowoczesny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Taniec nowoczesny (4–5 lat)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Jazz",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Contemporary Jazz",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akrobatyka",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "High heels",
+     "title": "High Heels",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Latino Solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata Solo",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "e4dee843-5d0b-4ac2-8fbb-fc449dfa08a2",
+   "name": "Vera Sport",
+   "source_url": "https://verasport.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "StressOut Joga",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Padel",
+     "title": "Kids / Teens Padel",
+     "level": "intermediate",
+     "format": "group"
+    },
+    {
+     "activity": "Padel",
+     "title": "Sekcja Pro (grupy 4-osobowe)",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Padel",
+     "title": "Sekcja Padla (grupy 6-osobowe)",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Padel",
+     "title": "Matchplay",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Padel",
+     "title": "Mexicano w parach",
+     "level": "intermediate",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "Urban Dance Zone – nazwy zajęć tylko w grafiku",
+   "FitFabric (3 kluby) – wspólna strona karnetów sieci",
+   "Well Fitness Łódź – adres strony to strona główna sieci",
+   "Aquapark Fala, Zatoka Sportu – brak opisu zajęć"
+  ]
+ }
+}

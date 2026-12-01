@@ -1,0 +1,2893 @@
+{
+ "city": "Wrocław",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "4ad082be-adfa-4f07-a9fb-bef1950b34bb",
+   "name": "Gawenda Dance",
+   "source_url": "https://www.gawendadance.pl/",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Lekcje indywidualne (walc, taniec użytkowy, pierwszy taniec)",
+     "level": "all_levels",
+     "format": "individual",
+     "description": "Terminy ustalane indywidualnie."
+    }
+   ]
+  },
+  {
+   "place_id": "e661038f-bf40-40c7-aba4-5bb1fb789823",
+   "name": "Salsa Fever",
+   "source_url": "https://salsafever.pl/",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "East Coast Swing",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "West Coast Swing",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Pierwszy taniec weselny",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Taneczny Klub Seniora",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa New York Style On2 – Mambo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa On2 dla młodzieży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa On2 dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Cha Cha Cha On2",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa Cubana / Rueda de Casino",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata tradycyjna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa Solo / Latino Solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata Solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Kizomba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "West Coast Swing dla dzieci i młodzieży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata dla młodzieży",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "340dd88e-9a62-480c-b81c-65235f7bc9e8",
+   "name": "La Rosa Negra",
+   "source_url": "https://www.larosanegra.wroclaw.pl/",
+   "classes": [
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 45
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 45
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Zouk",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 45
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Zajęcia od podstaw",
+     "level": "beginner",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "f91d5234-0fce-4ece-b1a7-ed74a7ac5694",
+   "name": "Studio Ruchu Klub Tańca Malwiny Pietrzyk",
+   "source_url": "https://klubtanca.pl",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Lekcje indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Pierwszy taniec weselny",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Kurs tańca towarzyskiego",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Kurs tańca użytkowego",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Kurs Salsy Latino Solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Kurs tango argentino",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "e726eae9-ea74-4819-90cf-b3ce784bb86c",
+   "name": "Hashtag Pole Dance",
+   "source_url": "https://hashtagpoledance.pl",
+   "classes": [
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance od zera",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "wt 17:10, pt 20:15"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance – grupy dalsze",
+     "level": "intermediate",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Spinning Pole",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Dynamic Pole",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Choreo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance 1:1",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Siłownia i trening siłowy",
+     "title": "Wzmacnianie pod pole dance",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy do 12 osób."
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy do 12 osób."
+    },
+    {
+     "activity": "Mobility",
+     "title": "Mobility",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy do 12 osób."
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening funkcjonalny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny 1:1",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 200
+    }
+   ]
+  },
+  {
+   "place_id": "67eec749-9de8-4f87-83cc-f5fb236a3331",
+   "name": "No Limits",
+   "source_url": "https://www.nolimits.art.pl/",
+   "classes": [
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata od podstaw",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "śr 18:30"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Taniec użytkowy",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "czw 19:30"
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Female choreo lata 2000",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 20:30"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Latino sensual dla pań",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 17:00"
+    },
+    {
+     "activity": "Aerial (szarfy, koło)",
+     "title": "Aerial Hoop",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 16:20"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "sob 13:20"
+    }
+   ]
+  },
+  {
+   "place_id": "52527f49-1c26-4181-a673-83749e5e21fc",
+   "name": "Akademia Tańca Esens",
+   "source_url": "https://www.esens.com.pl",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Taniec towarzyski i latynoamerykański",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Tango",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Zajęcia taneczne dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–12 lat."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip-Hop",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "K-pop Dance",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Discofox",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "e229fe20-eafe-4d75-b72f-c2351b6714f2",
+   "name": "Instytut Pilates",
+   "source_url": "https://www.instytutpilates.pl/",
+   "classes": [
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates indywidualny",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates grupowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates dla początkujących",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates rehabilitacyjny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Pilates dla seniorów",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates na matach",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates na reformerach",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates na wieżach, beczkach i krzesłach",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Zenga – joga na reformerach",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Total barre",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "2d9b1a4f-3378-43c0-9d8e-cdca5d3e95a0",
+   "name": "Dharma Yoga - Anna Ładziak",
+   "source_url": "https://dharmayoga.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Podstawy Jogi",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Ashtanga Yoga – Primary i Intermediate",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Ashtanga Mysore",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Vinyasa Flow",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga relaksacyjna / powięziowa / Yin",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Hatha Yoga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Prenatal Vinyasa Yoga",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od II trymestru."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Postnatal Yoga – joga po porodzie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Rodzinna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates na macie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Aerial Yoga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kalistenika",
+     "title": "Animal Flow",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Handstand – balanse i pozycje odwrócone",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kalistenika",
+     "title": "Kalistenika",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "4a15a48a-8d85-48d6-8c8f-f8884a098c00",
+   "name": "Pole Dance Institute",
+   "source_url": "https://www.poledance-institute.pl",
+   "classes": [
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Początkujący i zaawansowani."
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Exotic Choreo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Flow Art",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla dzieci."
+    },
+    {
+     "activity": "Stretching",
+     "title": "Pole Stretch",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Spinning Pole",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Sport",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Aerial Hammock",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "6f416fdb-3432-4d86-845a-364c1bc5ecd5",
+   "name": "Flow Robotnicza – ścianka wspinaczkowa",
+   "source_url": "https://flowclimbingspace.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Wspinanie – zajęcia grupowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Płynny start",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening ogólnorozwojowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Treningi personalne",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "e77b785e-8dc3-492c-8205-d8f980b5f7b4",
+   "name": "Flow Climbing Space",
+   "source_url": "https://flowclimbingspace.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Wspinanie – zajęcia grupowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Płynny start",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening ogólnorozwojowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Treningi personalne",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "6ff10a8d-de0d-45fa-a78a-0caeeb52d8f8",
+   "name": "Ścianka wspinaczkowa Fpinka.pl",
+   "source_url": "https://www.fpinka.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Kurs podstaw asekuracji dla dorosłych",
+     "level": "beginner",
+     "format": "group",
+     "description": "Min. 2 osoby; 120 zł/os. + wstęp."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Kurs asekuracji dolnej",
+     "level": "all_levels",
+     "format": "group",
+     "description": "3 dni po 2 h, min. 2 osoby; 500 zł/os. + wstęp."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje dziecięce i młodzieżowe",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Do 16 lat."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje dla dorosłych",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "5c0ace1a-eb28-4ea1-89a6-db2da3af0f1a",
+   "name": "Adrenalina Boxing Club",
+   "source_url": "https://adrenalina.wroclaw.pl/",
+   "classes": [
+    {
+     "activity": "Boks",
+     "title": "Mini Boks",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci 5–9 lat."
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks – młodzież początkująca",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks – młodzież zawodnicza",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks dla kobiet",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing dla kobiet",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks Open",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dorośli, także grupy poranne."
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "3da624bd-9e78-4063-9570-0798f1a8fb2b",
+   "name": "Klub Sportów Walki Kame Gym Wrocław",
+   "source_url": "https://kamegym.pl",
+   "classes": [
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Łobuzy – zajęcia ruchowe",
+     "level": "all_levels",
+     "format": "group",
+     "description": "2–5 lat."
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–9 lat."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–9 lat."
+    },
+    {
+     "activity": "Judo",
+     "title": "Judo Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–9 lat."
+    },
+    {
+     "activity": "Judo",
+     "title": "Judo Junior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "9–13 lat."
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA Junior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "10–15 lat."
+    },
+    {
+     "activity": "Taekwondo",
+     "title": "Taekwondo Junior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "10–15 lat."
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Gimnastyka korekcyjna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks od podstaw",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA od podstaw",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing od podstaw",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Zapasy",
+     "title": "Zapasy od podstaw",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Samoobrona",
+     "title": "Kame Fight Women",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla kobiet: walka, samoobrona, siła."
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny 1:1",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "d049b5ba-d690-4a74-9e36-cd4f46bcd5aa",
+   "name": "Fight Club Champion Wrocław",
+   "source_url": "https://fightclubchampion.pl/",
+   "classes": [
+    {
+     "activity": "Boks",
+     "title": "Grupa START – boks",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Grupa START – kickboxing",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Muay Thai",
+     "title": "Grupa START – muay thai",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "Grupa START – MMA",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "Brazilian jiu-jitsu",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zapasy",
+     "title": "Zapasy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing Ladies",
+     "level": "all_levels",
+     "format": "group",
+     "description": "4 treningi w tygodniu."
+    },
+    {
+     "activity": "Samoobrona",
+     "title": "Ladies Class",
+     "level": "all_levels",
+     "format": "group",
+     "description": "2 treningi w tygodniu."
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Maluchy na macie",
+     "level": "all_levels",
+     "format": "group",
+     "description": "3–6 lat."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "5–8 lat i od 9 lat."
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–12 lat."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing Junior",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA Junior",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Wrocław do Walki – dziecko z rodzicem",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny (boks, kickboxing, muay thai, MMA)",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 199,
+     "description": "60 min."
+    }
+   ]
+  },
+  {
+   "place_id": "81dfb365-c9ac-4592-ab17-1c9c41df4641",
+   "name": "Akademia Sztuk Walki",
+   "source_url": "http://www.asw.wroclaw.pl/",
+   "classes": [
+    {
+     "activity": "Boks",
+     "title": "Boks dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Poziom podstawowy i zaawansowany."
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Akademia młodych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Elementy judo, boksu i karate."
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks młodzieżowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Karate",
+     "title": "Karate dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening obwodowy",
+     "title": "Treningi obwodowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening indywidualny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "111a4fea-1ed1-440b-bcdf-06d54a6cce5b",
+   "name": "KS Gym & Fight",
+   "source_url": "https://gymfight.pl/",
+   "classes": [
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od początkujących do zawodników."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "8–13 lat."
+    },
+    {
+     "activity": "Kettlebell",
+     "title": "Kettlebell",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "9009ea07-a505-4b0a-82b9-f8911a6e12f0",
+   "name": "Biała Sowa",
+   "source_url": "https://www.airjoga.pl",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga i uważność w ruchu dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 16:30–17:30"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 16:30–17:30, czw 17:30–18:30"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga od podstaw",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "pon 17:00–18:00"
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Air Joga od podstaw",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "pon 18:00–19:30, czw i pt 18:15–19:30"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga i trening funkcjonalny",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 18:15–19:30"
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Air Joga – grupa otwarta",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 19:15–20:30, śr 18:15–19:30"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Kundalini",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt 9:30–11:00, czw 20:00–21:30"
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Joga w ciąży",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "śr 17:00–18:10, pt 10:00–11:15"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "śr 18:15–19:45"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Rytmika i bliskość natury",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "czw 17:30–18:30",
+     "description": "Dzieci od 5 lat."
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "czw 18:00–19:00"
+    }
+   ]
+  },
+  {
+   "place_id": "10b5efdf-0cab-4a14-9b5d-9b9bd6dd6692",
+   "name": "Manomani",
+   "source_url": "https://manomani.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga wg metody Iyengara",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "6d30e7b4-5ac6-4346-872f-2049e09ee70b",
+   "name": "Studio Tańca Al-Mara",
+   "source_url": "https://al-mara.pl",
+   "classes": [
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata Solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Bollywood",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Burlesque",
+     "title": "Burleska",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa Latino Mix Solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Samba brazylijska",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Taniec brzucha (modern, tradycyjny, tribal)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Discofox",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Lindy Hop & Swing",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Pierwszy taniec – zajęcia grupowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Rock'n'Roll",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Tango argentyńskie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Taniec towarzyski",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Pierwszy taniec – zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "60baa999-1b24-47b2-ad43-3573cbe50a3c",
+   "name": "Well Fitness Kleczków",
+   "source_url": "https://wellfitness.pl/silownia/wroclaw/kleczkow",
+   "classes": [
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Belly & Booty",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "048cc67e-d00c-4f3d-9f49-2a40dcf6baef",
+   "name": "Well Fitness Tęczowa",
+   "source_url": "https://wellfitness.pl/silownia/wroclaw/teczowa",
+   "classes": [
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Salsation",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "ABT",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Body Pump",
+     "title": "Be Pumpin'",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening obwodowy",
+     "title": "Trening obwodowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "12ea2f16-6bd5-4894-b2d4-34ce57bd751e",
+   "name": "Well Fitness Biskupin",
+   "source_url": "https://wellfitness.pl/silownia/wroclaw/biskupin",
+   "classes": [
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBW – trening całego ciała",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Kettlebell",
+     "title": "Kettlebells",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "0abb2773-b7d3-4a1c-b4f8-123d19ef5b00",
+   "name": "Well Fitness Ferio Gaj",
+   "source_url": "https://wellfitness.pl/silownia/wroclaw/ferio-gaj",
+   "classes": [
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Aktywny Senior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBW – trening całego ciała",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Body Pump",
+     "title": "Be Pumpin'",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening funkcjonalny",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "2a5e1524-1aad-4d3a-81ab-45c7649c227a",
+   "name": "Well Fitness Astra",
+   "source_url": "https://wellfitness.pl/silownia/wroclaw/astra",
+   "classes": [
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Aktywny Senior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "HYROX",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "e6b69d61-261a-4d90-a7b5-7265b81c6171",
+   "name": "Well Fitness Grabiszyn",
+   "source_url": "https://wellfitness.pl/silownia/wroclaw/grabiszyn",
+   "classes": [
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Aktywna ciąża",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Aktywny senior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Muay Thai",
+     "title": "Boks tajski",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "4a46f091-d232-42f5-b93c-1c402b7a2cb0",
+   "name": "Well Fitness Karłowice",
+   "source_url": "https://wellfitness.pl/silownia/wroclaw/karlowice",
+   "classes": [
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Aktywny Senior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Aktywna Ciąża",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBW – trening całego ciała",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fit Ball",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "Cross training",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "c825f469-3785-437b-9a95-adbf85f1c970",
+   "name": "CityFit Wrocław Wroclavia",
+   "source_url": "https://cityfit.pl/kluby/wroclaw-wroclavia/",
+   "classes": [
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Cardio",
+     "title": "Cardio & Shape",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Cellulit Killer",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBC",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Body Pump",
+     "title": "City Pump",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Body Shape",
+     "title": "Body Shape",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "City Sexy Women",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Step",
+     "title": "City Step",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "1c568759-61a9-4168-8aae-339da0b681ea",
+   "name": "Hasta La Vista",
+   "source_url": "https://hastalavista.pl/",
+   "classes": [
+    {
+     "activity": "Squash",
+     "title": "Szkółka squasha dla juniorów",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Badminton",
+     "title": "Szkółka badmintona dla juniorów",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis stołowy",
+     "title": "Szkółka tenisa stołowego dla juniorów",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fitness grupowy",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "e2442c4f-06fa-4cff-b7b4-4bb122e04a1b",
+   "name": "City Sports",
+   "source_url": "https://www.citysports.com.pl/",
+   "classes": [
+    {
+     "activity": "Pilates",
+     "title": "Power Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening obwodowy",
+     "title": "Trening obwodowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Salsation",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "HIIT",
+     "title": "HIIT",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga relaksacyjna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Zajęcia dla seniorów",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Zajęcia dla kobiet w ciąży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Squash",
+     "title": "Treningi squasha dla dorosłych",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Badminton",
+     "title": "Treningi badmintona (dorośli i młodzież)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "ee6f11d2-c679-4bae-ade4-67da5f9a4772",
+   "name": "Aqua-Forma",
+   "source_url": "https://aqua-forma.pl/",
+   "classes": [
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua aerobik",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "schedule_note": "codziennie, wiele terminów",
+     "description": "50 zł (8:00–14:00) lub 58 zł (15:00–21:00) za wejście."
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua Pole Active + step",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 9:00, pt 10:00, nd 8:00"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Brzuch i pośladki",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "codziennie, wiele terminów"
+    },
+    {
+     "activity": "Aqua cycling",
+     "title": "Rowery, orbitreki, step (w wodzie)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon–sob, wiele terminów"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup i stawy",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon–sob 13:00"
+    },
+    {
+     "activity": "Nauka pływania",
+     "title": "Nauka pływania w parach",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 140,
+     "schedule_note": "pt 16–18, sob–nd 13–18",
+     "description": "Max 2 osoby, 55 min; dzieci od 6 lat i dorośli."
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Zajęcia korekcyjne dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "schedule_note": "śr 16:00",
+     "description": "Dzieci od 10 lat, 50 min."
+    }
+   ]
+  },
+  {
+   "place_id": "90113010-0b29-4c81-b7a0-3a46fb2773e7",
+   "name": "Treningmam.pl",
+   "source_url": "https://www.treningmam.pl",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Aerial Joga w hamakach",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Klasyczny Pilates na macie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Zajęcia dla kobiet w ciąży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Zajęcia dla kobiet po ciąży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aerial (szarfy, koło)",
+     "title": "Aerial Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla dzieci."
+    },
+    {
+     "activity": "Aerial (szarfy, koło)",
+     "title": "Aerial Teens",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla nastolatków."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Rodzinna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Zajęcia Gordonowskie",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia umuzykalniające dla najmłodszych."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dla początkujących",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "ebcd4aed-a1c5-4fba-aaf8-63d067ba056e",
+   "name": "Hardy Wyższa Forma",
+   "source_url": "https://www.hardywyzszaforma.pl",
+   "classes": [
+    {
+     "activity": "Siłownia i trening siłowy",
+     "title": "Athletic – siła i sylwetka",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Speed – kondycja i wytrzymałość",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Mobility",
+     "title": "Balance – mobilność i zdrowie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Kurs Wprowadzający",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "wt i czw 18:00",
+     "description": "8 treningów w miesiąc, mała grupa."
+    }
+   ]
+  },
+  {
+   "place_id": "c9eb799f-be76-4e73-aeef-57f117a819c5",
+   "name": "11 Dom",
+   "source_url": "https://11dom.pl",
+   "classes": [
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Flamenco",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Tańce w kręgu",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Taniec intuicyjny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Kontakt improwizacja",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Tańce szkockie Ceilidh",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Mobility",
+     "title": "Metoda Feldenkraisa",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Qigong",
+     "title": "Qigong",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "915b189b-bb7c-4d87-be44-9a8fa3f53850",
+   "name": "UP Wrocław Infinity",
+   "source_url": "https://up-fit.pl/up-wroclaw-infinity",
+   "classes": [
+    {
+     "activity": "Pilates",
+     "title": "UP Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "UP Brazylijskie pośladki",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Salsation",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "UP Brzuch i pośladki",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Body Pump",
+     "title": "UP Sztangi",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kettlebell",
+     "title": "UP Kettlebell",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "UP ABT",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "HIIT",
+     "title": "UP HIIT",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "UP Full Body Workout",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "UP Stretching",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Step",
+     "title": "UP Step",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "UP Box",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "UP TBC",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "UP Kickboxing",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Body Shape",
+     "title": "UP Shape",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "UP Healthy Back",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "UP Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tabata",
+     "title": "UP Tabata",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening obwodowy",
+     "title": "Trening obwodowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "UP Functional",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "High heels",
+     "title": "UP High Heels",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kalistenika",
+     "title": "UP Kalistenika",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Mobility",
+     "title": "UP Mobility",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "UP Cross",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "95dda83d-ed8c-4d20-b678-0d3e7633edf4",
+   "name": "Postawne Dzieciaki",
+   "source_url": "https://postawnedzieciaki.pl",
+   "classes": [
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Gimnastyka korekcyjna dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "5–14 lat, grupy 4–8 dzieci; wymagana diagnostyka postawy."
+    }
+   ]
+  },
+  {
+   "place_id": "ecfa4875-8253-4614-8436-06a1ff85bc58",
+   "name": "Top Spin Klub",
+   "source_url": "https://topspinklub.pl/",
+   "classes": [
+    {
+     "activity": "Tenis stołowy",
+     "title": "Treningi dla średnio zaawansowanych",
+     "level": "intermediate",
+     "format": "group",
+     "schedule_note": "pon i czw 17:30–19:00"
+    },
+    {
+     "activity": "Tenis stołowy",
+     "title": "Treningi dla początkujących",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "śr 17:30–19:00"
+    },
+    {
+     "activity": "Tenis stołowy",
+     "title": "Treningi dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy 8-osobowe."
+    }
+   ]
+  },
+  {
+   "place_id": "40f8a590-0bea-441b-a840-7d2d8c5dffd6",
+   "name": "Widzi Space",
+   "source_url": "https://www.widzispace.pl",
+   "classes": [
+    {
+     "activity": "Kalistenika",
+     "title": "Body Control",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Flow",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Mobility",
+     "title": "Mobility",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "Morning flow",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates na macie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Power Move",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening funkcjonalny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Yin Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy Kręgosłup + Oddech",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "5ec38aaf-d70a-4c5e-9e81-dbda59588904",
+   "name": "Aquapark Wrocław Borowska",
+   "source_url": "https://aquapark.wroc.pl/",
+   "classes": [
+    {
+     "activity": "Nauka pływania",
+     "title": "Szkoła pływania",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Aqua Kids Academy – zajęcia dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "AquaFitness",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Zajęcia fitness",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Senior w Aquaparku",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    }
+   ]
+  },
+  {
+   "place_id": "83ad6fba-6130-478b-97ed-aa84259922cb",
+   "name": "Aquapark Wrocław Brochów",
+   "source_url": "https://aquapark.wroc.pl/",
+   "classes": [
+    {
+     "activity": "Nauka pływania",
+     "title": "Szkoła pływania",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Aqua Kids Academy – zajęcia dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "AquaFitness",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Zajęcia fitness",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Senior w Aquaparku",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia Aquaparku Wrocław; strona nie rozróżnia lokalizacji Borowska / Brochów."
+    }
+   ]
+  },
+  {
+   "place_id": "1c56f319-09d0-42b1-a785-7d3bdb99b100",
+   "name": "Pływalnia Orbita",
+   "source_url": "https://spartan.wroc.pl/plywalniaorbita/",
+   "classes": [
+    {
+     "activity": "Nauka pływania",
+     "title": "Nauka pływania – szkolenia grupowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua Fitness",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Nauka pływania",
+     "title": "Lekcje indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "8c5c7f15-9668-4df8-9d07-090e5d49c467",
+   "name": "Winner's Tennis Club",
+   "source_url": "https://winnerstennisclub.pl/",
+   "classes": [
+    {
+     "activity": "Tenis",
+     "title": "Szkółki tenisowe dla dzieci i dorosłych",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "fffadf7c-63c3-447f-9b47-b1f4890a60a1",
+   "name": "Fittenis",
+   "source_url": "https://teniswroclaw.com.pl/",
+   "classes": [
+    {
+     "activity": "Tenis",
+     "title": "Tenis dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis",
+     "title": "Tenis dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Każdy poziom, także indywidualnie."
+    },
+    {
+     "activity": "Tenis",
+     "title": "Cardio tenis",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis",
+     "title": "Trening indywidualny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "371ebdb5-2315-45fe-93ca-7ce804f567a7",
+   "name": "Zwycięska",
+   "source_url": "https://zwycieska-fitness.pl",
+   "classes": [
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Indoor cycling",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Body Pump",
+     "title": "Body Pump",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Zajęcia dla mam",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "e145c6a4-9146-4b71-a38a-6f24eac927a8",
+   "name": "WroX Gym",
+   "source_url": "https://www.wroxgym.pl/",
+   "classes": [
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Start",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Medium",
+     "level": "intermediate",
+     "format": "group",
+     "description": "Od 16 lat."
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Women (Gi i No-Gi)",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Kobiety od 16 lat."
+    },
+    {
+     "activity": "Muay Thai",
+     "title": "Muay Thai",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Maluchy na macie",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 3 lat."
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA Kids",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "Teens Fight",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla młodzieży."
+    }
+   ]
+  },
+  {
+   "place_id": "ffd29615-0c7d-4743-b145-c0c33bca8a63",
+   "name": "Fabryka Energii",
+   "source_url": "https://fabrykaenergii.pl",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dla początkujących",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Grupa średnio zaawansowana",
+     "level": "intermediate",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Grupa zaawansowana",
+     "level": "advanced",
+     "format": "group",
+     "description": "Dla stałych uczniów."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Iyengara",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Vinyasa joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Hatha joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Kundalini joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Ashtanga joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Yin joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga regeneracyjna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Joga dla kobiet w ciąży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dla rodziców z dziećmi",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga poranna",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "aea4da38-e519-4f11-b1ed-1231a747bade",
+   "name": "Reprezentacyjny Dolnośląski Zespół Pieśni i Tańca \"Wrocław\"",
+   "source_url": "https://zespol.wroc.pl",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Grupy taneczne 18+ i 40+",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Mały Wrocław – grupy dziecięce i młodzieżowe",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci od 3 lat."
+    }
+   ]
+  },
+  {
+   "place_id": "1471b679-1416-4f35-88a3-0914e389306b",
+   "name": "Forza Wrocław",
+   "source_url": "https://www.forza.wroclaw.pl/klecina",
+   "classes": [
+    {
+     "activity": "Piłka nożna",
+     "title": "Bambini (rocznik 2022)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pt 17:30–18:15"
+    },
+    {
+     "activity": "Piłka nożna",
+     "title": "Skrzat (rocznik 2021)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon i śr 16:30–17:30"
+    },
+    {
+     "activity": "Piłka nożna",
+     "title": "Żak (roczniki 2019/2020)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon–czw, 2 treningi w tygodniu"
+    },
+    {
+     "activity": "Piłka nożna",
+     "title": "Orlik (roczniki 2016–2018)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt i czw wieczorem"
+    },
+    {
+     "activity": "Piłka nożna",
+     "title": "Młodzik (roczniki 2014/2015)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt i czw 17:30–19:00"
+    }
+   ]
+  },
+  {
+   "place_id": "21be30f9-7f55-4d07-8a01-532a129c1c5a",
+   "name": "Centrum Treningowe Spiska",
+   "source_url": "https://spiska.spartan.wroc.pl/",
+   "classes": [
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening funkcjonalny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fitness",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Spinning",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Rolki",
+     "title": "Szkolenia rolkarskie",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "25b2180a-a7d0-4f64-bd3c-1ba9ccb6c1f7",
+   "name": "Wrocławskie Centrum Treningowe Spartan",
+   "source_url": "https://spiska.spartan.wroc.pl/",
+   "classes": [
+    {
+     "activity": "Tenis",
+     "title": "Akademia Tenisa",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "b0b71657-67e3-4db2-8bba-51c276eb62bf",
+   "name": "Eiger",
+   "source_url": "http://www.eiger.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje dla dzieci i młodzieży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcja dla dorosłych",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Kursy i szkolenia wspinaczkowe",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "db5d30c5-f728-4e11-bd4a-632dea092af6",
+   "name": "Wrocław Squash Club",
+   "source_url": "https://wsclub.pl/",
+   "classes": [
+    {
+     "activity": "Squash",
+     "title": "Akademia Squasha – Junior",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Squash",
+     "title": "Akademia Squasha – Master",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Badminton",
+     "title": "Akademia Badmintona",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Squash",
+     "title": "Damska Akademia Squasha",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Fitness – zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "bc424f47-3253-4b47-851e-6e4c713e1754",
+   "name": "WCT Spartan Krajewskiego",
+   "source_url": "http://krajewskiego.spartan.wroc.pl",
+   "classes": [
+    {
+     "activity": "Piłka nożna",
+     "title": "Szkółka piłkarska dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis",
+     "title": "Szkółka tenisowa (dzieci i dorośli)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Siatkówka",
+     "title": "Zajęcia siatkówki",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "0f0db4e8-e479-417f-8507-2e10dc333ffa",
+   "name": "Studio treningowe Body Coach",
+   "source_url": "https://body-coach.pl/",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Mini Groups",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Zajęcia taneczne dla kobiet",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "Drzewo Życia – grafik w systemie zewnętrznym",
+   "Pole Dance Studio – grafik w podstronie",
+   "Groto – brak zajęć",
+   "Klub karate Kyokushin – grafik w podstronie",
+   "FightLab – brak opisu zajęć",
+   "Well Fitness Podwale – adres to lista klubów",
+   "RioTopGym (2 wpisy), FunFit Gym – brak zajęć grupowych",
+   "S&C Performance, Lokal 32 – zajęcia tylko w podstronach",
+   "Add Fit – grafik w WodGuru",
+   "Baby Gym Maślice – grupy sieci niepotwierdzone dla lokalizacji",
+   "4emka",
+   "CrossGym – grafik w podstronie",
+   "Gympoint, Innovation Gym – grafik jako obraz/podstrona",
+   "Bodyset – trening personalny",
+   "Wiking, 7 Siekier – rzut toporem",
+   "Yeah Gym, Sportwerk (403), Jump4U, Jumphall, studia EMS (4), Nurt Pilates (fitssey), Wibrem, Spartan Lubińska, pływalnia AWF, Pegaz, Final Bowl, Le Mans, War Zone – brak zajęć lub opisu",
+   "Joga Centrum Wrocław – strona wspólna z Krakowem (jogacentrum.org)"
+  ],
+  "nie_dziala_strona": [
+   "Wrocławska Szkoła Baletowa (certyfikat)",
+   "Fit-Dance",
+   "Street Dance Acedemy (certyfikat)",
+   "Altra Fitness Club",
+   "Reforma STF",
+   "Body4Soul",
+   "California (reset połączenia)",
+   "Latający Spodek (404)",
+   "Centrum Tenisowe Redeco (500)",
+   "WKK Sport Center (404)"
+  ],
+  "zmiana_marki": [
+   "Joga w Leśnicy → przekierowanie na portalmocy.pl",
+   "Fabryczna boulder → przekierowanie na noise-boulder.pl",
+   "Shakti Shala Akademia Ruchu → przekierowanie na beatadarowska.pl"
+  ],
+  "blokuje_pobieranie": [
+   "Zerwa (403)"
+  ],
+  "do_sprawdzenia": [
+   "Klub Hawana – domena klubhawana.pl prowadzi do strony kasyna (prawdopodobnie przejęta)"
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "city": "Bytom",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "9b36a637-3e34-458b-a845-5208014ae7c9",
+   "name": "Well Fitness Bytom",
+   "source_url": "https://wellfitness.pl/silownia/bytom",
+   "classes": [
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Kettlebell",
+     "title": "Kettlebells",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Body Pump",
+     "title": "Be Pumpin'",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "b5ff1f86-81e9-4c4e-9a46-98327d5e58e8",
+   "name": "Centrum Sportów Wspinaczkowych i Siłowych Skarpa Bytom",
+   "source_url": "https://skarpabytom.pl/",
+   "classes": [
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "Crossfit",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "Sport Dolina – szkółka narciarska (brak kategorii w aplikacji)",
+   "Xtreme Fitness Bytom – nazwy zajęć tylko w grafiku",
+   "Pływalnia OSiR, S-Kart, Royal, Górnik, korty – brak zajęć"
+  ]
+ }
+}

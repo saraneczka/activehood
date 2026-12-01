@@ -1,0 +1,28 @@
+{
+ "city": "Ruda Śląska",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "1759551f-3f52-4138-baa4-54a534cc2968",
+   "name": "Trening dla kobiet",
+   "source_url": "https://studio.treningdlakobiet.pl/",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Trening grupowy dla kobiet",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy do 6 osób."
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "Just GYM Ruda – brak nazw zajęć",
+   "body in motion – trening personalny i fizjoterapia, bez zajęć",
+   "Bunkier (wskale.pl) – brak informacji o ściance",
+   "Zdrofit, Aquadrom, kluby piłkarskie i tenisowe – brak zajęć"
+  ]
+ }
+}

@@ -1,0 +1,911 @@
+{
+ "city": "Pozostałe miejscowości",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "7172b722-661d-40a1-95ef-485e50deb21a",
+   "name": "joga w elektrowni (Bielsko-Biała)",
+   "source_url": "https://bielskojoga.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Kurs jogi Iyengara I stopnia",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "wt 17:30, czw 20:00 (kursy jesienne)"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Kurs Wstępny II Stopnia",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Grupa Początkująca Plus",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Grupa Ogólna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Joga dla osób 60+",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "8203275d-52f1-46c3-a9da-fcee5039b485",
+   "name": "Feniks Bielsko-Biała",
+   "source_url": "https://feniksbielsko.pl/",
+   "classes": [
+    {
+     "activity": "Krav Maga",
+     "title": "Krav Maga",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Małe grupy; pierwszy trening bezpłatny."
+    },
+    {
+     "activity": "Samoobrona",
+     "title": "Defendo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Spartan",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Mobility",
+     "title": "Mobility",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening funkcjonalny",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "1832c1f8-5aed-4c27-83f8-c31887986d24",
+   "name": "Czarny Smok (Wodzisław Śląski)",
+   "source_url": "https://klubczarnysmok.pl",
+   "classes": [
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Muay Thai",
+     "title": "Muay Thai",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "Brazylijskie jiu-jitsu",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "Crossfit",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Treningi personalne",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "325fc50d-44fa-4496-a240-f52b43fc989b",
+   "name": "UKS Dwójka Tarnowskie Góry",
+   "source_url": "https://judotg.pl/",
+   "classes": [
+    {
+     "activity": "Judo",
+     "title": "Zabawa judo",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 5 lat."
+    },
+    {
+     "activity": "Judo",
+     "title": "Judo sportowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Judo",
+     "title": "Judo dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dorośli i starsza młodzież."
+    }
+   ]
+  },
+  {
+   "place_id": "8aa53f61-2a2d-4b84-9e43-e02624d812a1",
+   "name": "MKS Skarbek (Tarnowskie Góry)",
+   "source_url": "https://skarbek.tarnogorski.pl/",
+   "classes": [
+    {
+     "activity": "Tenis stołowy",
+     "title": "Sekcja tenisa stołowego",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "c2d1751e-13fc-421a-8567-53a92338da15",
+   "name": "Fight Club Knurów",
+   "source_url": "http://www.fcknurow.pl",
+   "classes": [
+    {
+     "activity": "Kickboxing",
+     "title": "Kick-Boxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci, nastolatki, dorośli; pierwszy trening bezpłatny."
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "Brazylijskie Jiu Jitsu",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Samoobrona",
+     "title": "Samoobrona",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening cech motorycznych",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "6f4b12e1-fd45-4c47-87e3-b5db75b3225b",
+   "name": "GimPoint (Będzin)",
+   "source_url": "https://gimpoint.pl/",
+   "classes": [
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Bobasy",
+     "level": "all_levels",
+     "format": "group",
+     "description": "2–3 lata, z opiekunem."
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Gimnastyka dla maluchów",
+     "level": "all_levels",
+     "format": "group",
+     "description": "3–6 lat."
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akrobatyka dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "7–16 lat."
+    },
+    {
+     "activity": "Parkour",
+     "title": "Parkour",
+     "level": "all_levels",
+     "format": "group",
+     "description": "7–18 lat."
+    },
+    {
+     "activity": "Aerial (szarfy, koło)",
+     "title": "Akrobatyka powietrzna (szarfy)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akrobatyka dla dorosłych",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "0d6b843e-cbeb-4e58-8029-bd778338fd8d",
+   "name": "Well Fitness Racibórz",
+   "source_url": "https://wellfitness.pl/silownia/raciborz",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fit Ball",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBW – trening całego ciała",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Salsation",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "0e49343f-5e36-4644-8ad5-0d50d04ada21",
+   "name": "Well Fitness Bielsko-Biała",
+   "source_url": "https://wellfitness.pl/silownia/bielsko-biala",
+   "classes": [
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Aktywna ciąża",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Indoor Cycling",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "0efd903e-b8c8-435b-b0e7-5d4998776425",
+   "name": "Well Fitness Czechowice-Dziedzice",
+   "source_url": "https://wellfitness.pl/silownia/czechowice-dziedzice",
+   "classes": [
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Aktywny Senior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Aktywna Ciąża",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fit Ball",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "TRX",
+     "title": "TRX",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Indoor Cycling",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "ce033c6e-de30-42a7-b83b-b806654333bc",
+   "name": "Forma Fitness Club (Żywiec)",
+   "source_url": "https://zywiecfitness.pl/",
+   "classes": [
+    {
+     "activity": "Body Shape",
+     "title": "Sexy Body",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "3× w tygodniu 8:00–9:00"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Jogolates",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "2× w tygodniu 16:50–17:50"
+    },
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 17:50–18:50"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup + wzmacnianie",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt 17:50–18:50"
+    },
+    {
+     "activity": "Fat burning",
+     "title": "Fat Killer",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "śr 17:50–18:50"
+    },
+    {
+     "activity": "Trening obwodowy",
+     "title": "Trening obwodowy",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt 19:00, czw 17:50"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Full Body Workout",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pt 17:50–18:50"
+    },
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Rowery",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon, śr, pt 19:00–20:00"
+    },
+    {
+     "activity": "Step",
+     "title": "Step funkcjonalny",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "czw 19:00–20:00"
+    },
+    {
+     "activity": "Siłownia i trening siłowy",
+     "title": "Strong Body",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 20:10–21:10"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Hot duet – brzuch i pośladki",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt i czw 20:10–21:10"
+    },
+    {
+     "activity": "Siłownia i trening siłowy",
+     "title": "Stay Strong",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "śr 20:10–21:10"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates + wzmacnianie",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pt 20:10–21:10"
+    }
+   ]
+  },
+  {
+   "place_id": "44c48362-8fb0-4a51-aaa0-c79a82dac362",
+   "name": "Klub taekwon-do AN-DO Pruszcz Gdański",
+   "source_url": "https://tkdpruszcz.pl/",
+   "classes": [
+    {
+     "activity": "Taekwondo",
+     "title": "Taekwon-do dla dorosłych i młodzieży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taekwondo",
+     "title": "Tygrysy – grupa dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "4–6 lat."
+    }
+   ]
+  },
+  {
+   "place_id": "001846c5-b6a2-4d81-ae02-4ad26c2b3898",
+   "name": "Morze Jogi Studio Sopot",
+   "source_url": "https://studiomorzejogi.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Kurs jogi od podstaw",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga poranna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dla początkujących",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga ogólna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "7cb31871-f6af-4e88-8891-45a798052341",
+   "name": "Park Wodny Tarnowskie Góry",
+   "source_url": "https://parkwodny.com.pl/",
+   "classes": [
+    {
+     "activity": "Nauka pływania",
+     "title": "Akademia Pływania",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua fitness",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Squash",
+     "title": "Sekcje squasha",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "5843429d-8d3d-4504-8187-6f4899430d24",
+   "name": "TG GYM PARK (Park Wodny)",
+   "source_url": "https://parkwodny.com.pl/",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Zajęcia fitness",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "5dbb04ad-bd44-499d-b417-cdf10ef36bdb",
+   "name": "Centrum Wspinaczkowe KLIF",
+   "source_url": "https://parkwodny.com.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje wspinaczkowe",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "badba90c-6a78-4b2d-b13c-48d819b12b7a",
+   "name": "Shausha Sport Club",
+   "source_url": "https://shausha.pl/",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Zajęcia fitness",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Karnet 4 zajęcia 139 zł, 8 zajęć 189 zł."
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates na reformerze",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "2f64ca4d-eafd-4ce8-a262-8dbca090a6ee",
+   "name": "Egurrola Dance Studio Konstancin",
+   "source_url": "https://egurrola.com/lokalizacje/szkola-tanca-konstancin-jeziorna/",
+   "classes": [
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Zabawy z tańcem i muzyką",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 3 lat."
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Balet",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Taniec nowoczesny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Jazz dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop i akrobatyka",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akrobatyka",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Jazz",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Latino Solo",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "e9767237-a58f-41f2-9ce3-8ad58e9dadca",
+   "name": "Well Fitness Wejherowo",
+   "source_url": "https://wellfitness.pl/silownia/wejherowo",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBW – trening całego ciała",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Salsation",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "c816957a-a6e9-4787-83ec-486ec7164c9f",
+   "name": "Well Fitness Słupsk",
+   "source_url": "https://wellfitness.pl/silownia/slupsk",
+   "classes": [
+    {
+     "activity": "Dance fitness",
+     "title": "Slavica Dance",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Belly & Booty",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "19998187-aefd-4dc1-bf25-bc569981c5a4",
+   "name": "Well Fitness Pruszcz Gdański",
+   "source_url": "https://wellfitness.pl/silownia/pruszcz-gdanski",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fit Ball",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Body Pump",
+     "title": "Be Pumpin'",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "7dc0f2e3-2520-4e5f-b2f5-32a83ce1581c",
+   "name": "Well Fitness Rumia Janowo",
+   "source_url": "https://wellfitness.pl/silownia/rumia",
+   "classes": [
+    {
+     "activity": "Dance fitness",
+     "title": "Salsation",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Be Active",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Be Fit",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "e7866b9b-51e4-4033-9da5-7acfef138d00",
+   "name": "Forma (Kartuzy)",
+   "source_url": "https://formakartuzy.pl",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Zajęcia fitness",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Spinning",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "97466812-bbd8-443d-84ce-85a2b7f4e207",
+   "name": "Śląskie Centrum Tenisa (Pszczyna)",
+   "source_url": "http://centrumtenisa.pl/",
+   "classes": [
+    {
+     "activity": "Tenis",
+     "title": "Pszczyńska Akademia Tenisa",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci i młodzież."
+    },
+    {
+     "activity": "Tenis",
+     "title": "Szkółki tenisowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis",
+     "title": "Kurs Tenis Xpress",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis",
+     "title": "Tenis dla Pań",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis",
+     "title": "Nauka gry",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "db7e785e-0b3b-4e0c-bc34-14c28ff6ec4e",
+   "name": "Centrum Formy (Dąbrowa Górnicza)",
+   "source_url": "https://centrumformy.com/",
+   "classes": [
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fitness",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "Cross",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kalistenika",
+     "title": "Kalistenika",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "Primaroca – grafik sekcji w podstronie",
+   "Fitolka – strona to blog",
+   "Laboratorium Tańca, KS Judo Lubliniec",
+   "Power4Body – EMS",
+   "Akademia Fitness (Racibórz) – grafik w podstronie",
+   "Jura Club – zabiegi indywidualne",
+   "CityGYM Rumia, Royal Fitness Bytów",
+   "Fitmania Kłobuck – grafik w wod.guru",
+   "Wodny Park Tychy – harmonogram w PDF",
+   "Q-Point – imprezy",
+   "PrimeGym, Profit Gym, Mariogym – grafik w podstronach"
+  ],
+  "blokuje_pobieranie": [
+   "Explozja Tańca (403)",
+   "Millenium Czeladź (406)",
+   "Paker Hala (403)"
+  ],
+  "nie_dziala_strona": [
+   "NavaYoga, Fudoshinkan (certyfikat)",
+   "Smart Gym Zabrze (503)",
+   "JuraFit (certyfikat)",
+   "Project Dance Studio",
+   "Flow Pole & Stretch Studio",
+   "BestFit Club (przerwa techniczna)",
+   "Fitness World",
+   "FORMA Częstochowa",
+   "Gosław Sport Center, AQUA fitclub (certyfikat)",
+   "Good Luck Club Starogard (404)",
+   "Studio Figura Słupsk (strona niedostępna)"
+  ],
+  "do_sprawdzenia": [
+   "Aria (Łazy) – to sala bankietowa, nie obiekt sportowy"
+  ],
+  "nieprzegladane": [
+   "Pozostałe ok. 70 obiektów z małych miejscowości (m.in. NJN Knurów, Siłownia Active, GymCity, BSOGK Bielsko-Biała, Brooklyn Gym, Squash Częstochowa, VitaSport, kluby piłkarskie, stadniny, tory, parki rozrywki, szkoły kite/nurkowania) – nie przeglądane; większość bez zajęć w kategoriach aplikacji"
+  ]
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "city": "Gdynia",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "9c636f1b-22d6-435f-8a11-2c7951bccfba",
+   "name": "Centrum Tańca \"Szczepan\"",
+   "source_url": "https://centrumtancaszczepan.pl/",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Kurs tańca towarzyskiego",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Kurs tańca dla całkowicie początkujących",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Pierwszy taniec weselny",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Indywidualna nauka tańca",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "ba9f8688-0365-4764-9960-43e32891528b",
+   "name": "UpGrade Studio",
+   "source_url": "https://upgradegdynia.pl/",
+   "classes": [
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Ladies' Fight Club",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Małe grupy."
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Gentlemen's Fight Club",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Małe grupy."
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Trening motoryczny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Athletic Movement",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kalistenika",
+     "title": "Kalistenika",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fit Mama",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Krav Maga",
+     "title": "Krav Maga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Samoobrona",
+     "title": "Samoobrona",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ No-Gi dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci i młodzież."
+    },
+    {
+     "activity": "Taekwondo",
+     "title": "Taekwondo",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci i młodzież."
+    },
+    {
+     "activity": "Krav Maga",
+     "title": "Krav Maga Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci i młodzież."
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Gym Junior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dzieci i młodzież."
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks dla dzieci i młodzieży",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "2ae0e892-36db-403d-891a-74f1fb7214a6",
+   "name": "Vataha Instytut Sztuk Walki",
+   "source_url": "https://www.vataha.pl/",
+   "classes": [
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "Gracie Jiu-Jitsu",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Sekcje Fundamentals i Mastery."
+    },
+    {
+     "activity": "Muay Thai",
+     "title": "Muay Thai",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Kali / Escrima",
+     "title": "Kalis Ilustrisimo",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "f6621369-4f07-46da-8212-20dbbad067ff",
+   "name": "Avanport",
+   "source_url": "https://avanportgdynia.pl/",
+   "classes": [
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "Cross training",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "do_sprawdzenia": [
+   "Studio BO.SO. Body&Soul – strona boso.com.pl opisuje studio w Warszawie, nie w Gdyni"
+  ],
+  "brak_konkretow": [
+   "Karate Klub Gdynia, Energy Club, i-Gym – brak nazw zajęć",
+   "Zdrofit (4), Well Fitness, Just GYM – sieci",
+   "Pływalnie, strzelnica, U7 – brak zajęć"
+  ],
+  "facebook": [
+   "Jump & Fly Fitness Studio",
+   "Fighting Spirit"
+  ]
+ }
+}

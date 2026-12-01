@@ -1,0 +1,214 @@
+{
+ "city": "Chorzów",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "75a8bd44-674a-423b-b155-1f64a6fd270c",
+   "name": "Tańcówka Art Studio Filia 2",
+   "source_url": "https://tancowka-artstudio.pl/",
+   "classes": [
+    {
+     "activity": "Jazz / modern",
+     "title": "Zespoły contemporary / modern jazz",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zespoły reprezentacyjne (Tańcóweczka, Kids, Teens, Junior)."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Zespoły new age / hip-hop",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zespoły reprezentacyjne."
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akrobatyka – zespoły reprezentacyjne",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Gimnastyka Smyka / Akro Baby / Akro Mini",
+     "level": "all_levels",
+     "format": "group",
+     "description": "3–5 lat."
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akro Kids / Akro Skrzaty",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–9 lat."
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akro Junior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "9–12 lat."
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Baby Balet / Mini Balet",
+     "level": "all_levels",
+     "format": "group",
+     "description": "3–5 lat."
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Modern dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–10 lat."
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Modern 11+",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 11 lat."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip-hop Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–10 lat."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip-hop Junior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 11 lat."
+    }
+   ]
+  },
+  {
+   "place_id": "3bfaf98b-1dcd-4df5-a5c7-28fd4cc0cbcc",
+   "name": "Strength Body",
+   "source_url": "https://sbody.pl/",
+   "classes": [
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Młodzież – zajęcia ogólnorozwojowe",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 11 lat."
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Dorośli – Sprawność i zdrowie",
+     "level": "beginner",
+     "format": "group",
+     "description": "Dla początkujących, wracających po przerwie, seniorów 60+ i osób po urazach; także indywidualnie."
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Dorośli – Forma i Sport",
+     "level": "advanced",
+     "format": "group",
+     "description": "Dla osób z doświadczeniem treningowym; także indywidualnie."
+    }
+   ]
+  },
+  {
+   "place_id": "a29d4900-7682-4f26-8635-c4f710d6e20f",
+   "name": "CityFit Chorzów",
+   "source_url": "https://cityfit.pl/kluby/chorzow-aks/",
+   "classes": [
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Cardio",
+     "title": "Cardio & Shape",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "TRX",
+     "title": "TRX",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBC",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "City Cross",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "HYROX",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Brazylijskie pośladki",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening obwodowy",
+     "title": "Trening obwodowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Fat burning",
+     "title": "Fat Burning",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "nie_dziala_strona": [
+   "Golden Fit (goldenfit.pl)",
+   "Body Fit Studio (bodystudio.biz)",
+   "Saturn Fitness (błąd certyfikatu)",
+   "Freestyle Park (park.freestylepark.pl)"
+  ],
+  "brak_konkretow": [
+   "Xtreme Fitness Chorzów – przekierowanie na ogólny cennik sieci",
+   "MORiS, Kąpielisko Fala, gokarty – brak zajęć"
+  ]
+ }
+}

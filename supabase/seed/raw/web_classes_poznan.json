@@ -1,0 +1,948 @@
+{
+ "city": "Poznań",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "0f4e25d3-62bc-42ca-986e-3853695ab93f",
+   "name": "Climbing Spot",
+   "source_url": "https://www.climbingspot.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "4–12 lat."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia dla młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "13–17 lat."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia dla początkujących",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia dla zaawansowanych",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje wspinaczkowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Kurs bulderingu dla początkujących",
+     "level": "beginner",
+     "format": "group",
+     "description": "Kurs 4-tygodniowy."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Wspinaczka terapeutyczna dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Trening indywidualny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "57cf4148-de97-4eca-a427-bb27f82d91a8",
+   "name": "Blok Line",
+   "source_url": "https://blokline.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Wspinaczkowy Start",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Wspinanie z instruktorem",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Kurs asekuracji",
+     "level": "beginner",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "5a48d66c-d0c5-42d6-99f7-b286c33c1159",
+   "name": "FitSwim",
+   "source_url": "https://fitswim.pl/",
+   "classes": [
+    {
+     "activity": "Nauka pływania",
+     "title": "Pływanie niemowląt",
+     "level": "all_levels",
+     "format": "group",
+     "description": "3–6 i 7–12 miesięcy."
+    },
+    {
+     "activity": "Nauka pływania",
+     "title": "Oswajanie z wodą",
+     "level": "all_levels",
+     "format": "group",
+     "description": "13–48 miesięcy."
+    },
+    {
+     "activity": "Nauka pływania",
+     "title": "Nauka pływania",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy wg poziomu, od poziomu I."
+    },
+    {
+     "activity": "Nauka pływania",
+     "title": "Zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua senior / Medical Gym",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua Aerobik 50+",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua Aerobik",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua AntyCelluLit",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua Body Perfect",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua Power Aerobik",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Aqua Fit Mama",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla kobiet w ciąży."
+    }
+   ]
+  },
+  {
+   "place_id": "def9cf49-eb4c-4073-b81f-e84e97fff7c9",
+   "name": "Gracie Barra",
+   "source_url": "https://www.gb-poznan.pl",
+   "classes": [
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "Brazylijskie jiu-jitsu",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Bezpłatne pierwsze zajęcia dla początkujących."
+    }
+   ]
+  },
+  {
+   "place_id": "711e65a8-5830-4846-b449-31e10e08776b",
+   "name": "Studio Yoga nad Maltą",
+   "source_url": "https://joganadmalta.pl",
+   "classes": [
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Joga dla kobiet w ciąży",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Joga dla seniorów",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "698a5dd9-2af5-40a2-ba76-6691723a5e51",
+   "name": "Codanza Academy",
+   "source_url": "https://www.codanzaacademy.com/",
+   "classes": [
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Rumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Tango",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Zouk",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Taniec współczesny",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "65110531-6231-426a-b5d8-1e7037bc5164",
+   "name": "Matusiak Akademia Aikido",
+   "source_url": "https://aikidomatusiak.pl/",
+   "classes": [
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    }
+   ]
+  },
+  {
+   "place_id": "1a022b6f-e953-4769-8200-fa146b53fdb4",
+   "name": "Matusiak Akademia Aikido",
+   "source_url": "https://aikidomatusiak.pl/",
+   "classes": [
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    }
+   ]
+  },
+  {
+   "place_id": "55634a00-c09b-46da-82cb-3dae5d59fc70",
+   "name": "Matusiak Akademia Aikido",
+   "source_url": "https://aikidomatusiak.pl/",
+   "classes": [
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    }
+   ]
+  },
+  {
+   "place_id": "89ec0924-e070-4afe-bf82-641d88462ccb",
+   "name": "Matusiak Akademia Aikido",
+   "source_url": "https://aikidomatusiak.pl/",
+   "classes": [
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    }
+   ]
+  },
+  {
+   "place_id": "18733b1f-aaf3-4249-aef1-a7c1d36ef517",
+   "name": "Matusiak Akademia Aikido",
+   "source_url": "https://aikidomatusiak.pl/",
+   "classes": [
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    }
+   ]
+  },
+  {
+   "place_id": "5a7fcc37-ede6-4148-8b00-ed143a65a575",
+   "name": "Matusiak Akademia Aikido",
+   "source_url": "https://aikidomatusiak.pl/",
+   "classes": [
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    },
+    {
+     "activity": "Aikido",
+     "title": "Aikido dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Grupy akademii; który dojo prowadzi którą grupę – w grafiku na stronie."
+    }
+   ]
+  },
+  {
+   "place_id": "6a0542b1-7040-4e82-a97d-d5a466eac227",
+   "name": "Szkoła Tańca Oscar Dance",
+   "source_url": "https://osdance.pl/",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Tango argentino",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Kameralne grupy."
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Taniec towarzyski",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Lekcje indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Pierwszy taniec",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "55e887ab-a167-4fa3-8ab6-aac3a5134011",
+   "name": "Egurrola Fitness Club",
+   "source_url": "https://www.efc.pl/",
+   "classes": [
+    {
+     "activity": "Body Pump",
+     "title": "Ladies Pump",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Klub tylko dla kobiet."
+    },
+    {
+     "activity": "Dance fitness",
+     "title": "Sexy Dance",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Joga & Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trampoliny",
+     "title": "Trampoliny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Mamy i Maluchy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Dancehall",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "bf7967b5-54ad-45b5-bf55-9f69d8dd46e6",
+   "name": "Halkownia",
+   "source_url": "https://halkownia.pl/",
+   "classes": [
+    {
+     "activity": "Krav Maga",
+     "title": "Krav Maga",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla każdego."
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Muay Thai",
+     "title": "Muay Thai",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "c3334726-0c39-4616-ace0-3e8575feccb0",
+   "name": "Gameness Team",
+   "source_url": "https://www.gamenessteam.pl",
+   "classes": [
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Kids (5–8 lat)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon, śr"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Kids (9–13 lat)",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt, czw, sob"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Intro",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon, śr, pt"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "K1 Intro",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "wt, czw"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Women",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "pon, śr"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ Pro (Gi / No Gi)",
+     "level": "advanced",
+     "format": "group",
+     "schedule_note": "codziennie wieczorem"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "Grupa poranna BJJ",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "Trening indywidualny BJJ / MMA",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Trening indywidualny K1",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Boks",
+     "title": "Trening indywidualny boks",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "afa04e45-907e-4bf3-bc9d-df29058e293d",
+   "name": "Well Fitness Poznań Półwiejska",
+   "source_url": "https://wellfitness.pl/silownia/poznan/polwiejska",
+   "classes": [
+    {
+     "activity": "Boks",
+     "title": "Boxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Kalistenika",
+     "title": "Kalistenika",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "d6e6f513-ee5a-4306-b8e6-a89c1f27b36e",
+   "name": "Well Fitness Poznań Pixel",
+   "source_url": "https://wellfitness.pl/silownia/poznan/pixel",
+   "classes": [
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Boks",
+     "title": "Boxing",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "e6105c79-eafe-4fd0-ba15-d5598c3bf88e",
+   "name": "Olimp centrum fitness",
+   "source_url": "https://www.olymp.org.pl/",
+   "classes": [
+    {
+     "activity": "Aerobik",
+     "title": "Aerobic",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Indoor cycling",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "e4ffb611-43e0-454e-b117-5e05147e41d7",
+   "name": "Nowa Forma",
+   "source_url": "https://www.nowa-forma.pl/",
+   "classes": [
+    {
+     "activity": "Trening personalny",
+     "title": "Trening personalny",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Zajęcia dla seniora",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Zajęcia dla kobiet w ciąży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Kameralne zajęcia."
+    },
+    {
+     "activity": "Mobility",
+     "title": "Powięź Elastyczność Balans w Formie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Fizjoterapia / rehabilitacja",
+     "title": "Trening medyczny",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "5c6134ad-aae6-4bf5-baaa-2886ec08cbd1",
+   "name": "Kohorta",
+   "source_url": "https://kohorta.pl",
+   "classes": [
+    {
+     "activity": "Muay Thai",
+     "title": "Muay Thai",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "MMA",
+     "title": "MMA",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Aerokickboxing",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "95e71c83-44af-4533-a115-1f09e2d9c8c7",
+   "name": "Remplus Fitness Poznań",
+   "source_url": "https://www.remplus.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "Crossfit",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Spinning / Indoor cycling",
+     "title": "Spinning",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "6ea9a001-88f3-4922-b639-6c88f77aa92a",
+   "name": "CITYZEN",
+   "source_url": "https://www.cityzenklub.pl/",
+   "classes": [
+    {
+     "activity": "Nauka pływania",
+     "title": "Kursy pływania",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Sezon 2026/2027."
+    }
+   ]
+  },
+  {
+   "place_id": "740ad9bc-8cd6-4681-8613-3e97b198f307",
+   "name": "Winner",
+   "source_url": "https://www.winner.poznan.pl/",
+   "classes": [
+    {
+     "activity": "Tenis",
+     "title": "Tenis dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tenis",
+     "title": "Tenis dla dorosłych",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "91b4398a-0b0e-4424-bc08-97d8616880ec",
+   "name": "Klub Uczelniany AZS Politechniki Poznańskiej",
+   "source_url": "https://cspp.put.poznan.pl/azs/",
+   "classes": [
+    {
+     "activity": "Badminton",
+     "title": "Sekcja badmintona",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Judo",
+     "title": "Sekcja judo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Karate",
+     "title": "Sekcja karate",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Sekcja kickboxingu",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Koszykówka",
+     "title": "Sekcje koszykówki kobiet i mężczyzn",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Piłka nożna",
+     "title": "Sekcje piłki nożnej i futsalu",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pływanie",
+     "title": "Sekcja pływacka",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "19f2bd11-66a1-4de4-b39c-74b5ede89fca",
+   "name": "AZS Poznań",
+   "source_url": "https://azs.poznan.pl",
+   "classes": [
+    {
+     "activity": "Koszykówka",
+     "title": "Akademia koszykówki dziewcząt",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dziewczęta od 6 lat."
+    }
+   ]
+  },
+  {
+   "place_id": "e8e28a9b-94ad-4f3c-982b-9b935d49ffa8",
+   "name": "Park Tenisowy Olimpia",
+   "source_url": "https://parktenisowy.pl/",
+   "classes": [
+    {
+     "activity": "Tenis",
+     "title": "Szkolenie tenisowe dla dzieci i młodzieży",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 5 lat."
+    },
+    {
+     "activity": "Tenis",
+     "title": "Szkolenie tenisowe dla dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Każdy poziom."
+    },
+    {
+     "activity": "Tenis",
+     "title": "Program dla zawodników",
+     "level": "advanced",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "Point Dance Studio – tylko aktualności",
+   "Sofit studio – EMS, dietetyka, fizjoterapia",
+   "Pole Technique, Studio Namaste Yoga – grafik w podstronie",
+   "Home of Body – trening personalny",
+   "Kuzi Sport, Fit:30 Studio (4 kluby) – zajęcia tylko w grafiku/podstronie",
+   "Bodywork – tylko kategorie usług",
+   "Padel Garden – wynajem",
+   "Hangar, pływalnie POSiR/Atlantis/uniwersytecka, kluby wioślarskie i kajakowe, KS Warta, MOS, FairPlayce, Czarna Kula, Black Horse, laser tag, Cascader, Termy – brak zajęć lub kategorii",
+   "Baza Gym, Flexy Friday – tylko system rezerwacji",
+   "CityFit Pestka, Well Fitness Grunwald – adres strony to strona główna sieci"
+  ],
+  "nie_dziala_strona": [
+   "Atlantis Fitness (404)",
+   "Zespół Łany (błąd certyfikatu)",
+   "Studio Synergy (404)",
+   "Basen Lechicka, Basen Rataje (błąd certyfikatu)"
+  ],
+  "zmiana_marki": [
+   "Niku Fitness – przekierowanie na championsbowling.pl"
+  ]
+ }
+}

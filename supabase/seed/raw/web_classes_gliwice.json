@@ -1,0 +1,422 @@
+{
+ "city": "Gliwice",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "2c6818ac-0244-45d8-9df9-096a2be16b63",
+   "name": "Studio Jogi Izabeli Raczkowskiej",
+   "source_url": "https://joga-gliwice.eu/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Poranna",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon i pt 8:15–9:30",
+     "description": "Grupa mieszana."
+    },
+    {
+     "activity": "Medytacja",
+     "title": "Medytacja",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 17:00–17:45"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Ashtanga od podstaw",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "pon 18:00–19:15"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Vinyasa wzmacniająca",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon i śr 19:30–20:45"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Zdrowy Kręgosłup",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt 18:00–19:15"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dla początkujących",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "wt i czw 19:30–20:45, pt 17:00–18:15"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Hormonalna",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "śr 8:15–9:30"
+    },
+    {
+     "activity": "Medytacja",
+     "title": "Joga Nidra",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "śr 17:00–17:45"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga od podstaw",
+     "level": "beginner",
+     "format": "group",
+     "schedule_note": "śr 18:00–19:15"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga Ashtanga",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "czw 18:00–19:15"
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Joga w chustach",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "sob"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 200
+    }
+   ]
+  },
+  {
+   "place_id": "ed4dc1a9-f164-46a8-a843-aef09b653d1e",
+   "name": "Let's Dance",
+   "source_url": "https://lets-dance.pl/",
+   "classes": [
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akrobatyka (dzieci i młodzież)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip-hop (dzieci, młodzież, dorośli)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Break dance (dzieci)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Taniec nowoczesny i współczesny (dzieci, młodzież)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Balet (dzieci)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Maluszki",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Zajęcia dla najmłodszych."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "K-pop (młodzież)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Popping (młodzież)",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Party dance / taniec użytkowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Latino",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "High heels",
+     "title": "High Heels",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Pierwszy taniec",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "25f2ca82-35bd-4443-ae1a-c17be5812b5a",
+   "name": "Fit Wizja - Pole Dance Gliwice",
+   "source_url": "http://www.fitwizja.pl/",
+   "classes": [
+    {
+     "activity": "Pole dance",
+     "title": "Pole dance",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Exotic",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aerial (szarfy, koło)",
+     "title": "Aerial hoop",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Aerial joga",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "9251e41b-20c4-41ec-87eb-e6c1c2ec7a3c",
+   "name": "Chwyciarnia",
+   "source_url": "https://chwyciarnia.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje wspinaczkowe dla dzieci i dorosłych",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Niewielkie grupy, zajęcia 2 h (najmłodsi 1 h)."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia indywidualne z instruktorem",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Kursy wspinaczkowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Szkolenie z asekuracji",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dla wspinaczy",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "8ab14ee7-9336-46db-8260-6a2df560809a",
+   "name": "Well Fitness Gliwice Kolberga",
+   "source_url": "https://wellfitness.pl/silownia/gliwice/kolberga",
+   "classes": [
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Be Healthy",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Mocny brzuch",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min, w cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "dc7a70da-b0ad-4ed2-8109-db8cd4c8f80f",
+   "name": "Open Sport",
+   "source_url": "https://open-sport.club/",
+   "classes": [
+    {
+     "activity": "Trening obwodowy",
+     "title": "Trening obwodowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "ABT (brzuch, uda, pośladki)",
+     "title": "Płaski brzuch",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Fat burning",
+     "title": "Turbo spalanie",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "59094311-bb96-470c-bc4a-e569b5284e72",
+   "name": "Jasna Sport i Rekreacja",
+   "source_url": "http://www.jasna31.pl",
+   "classes": [
+    {
+     "activity": "Aqua aerobik",
+     "title": "Aqua Aerobic",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fitness",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Judo",
+     "title": "Judo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wing Chun",
+     "title": "Wing Chun",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "CityFit Gliwice – strona klubu 404",
+   "Zdrofit / Well Fitness / Xtreme – nieprzeglądane (sieci)",
+   "Pływalnie MZUK (Olimpijczyk, Mewa, Delfin) – tylko wejścia na basen",
+   "Squashmania – tylko wynajem kortów"
+  ],
+  "nie_dziala_strona": [
+   "Stary Hangar (staryhangar.pl)",
+   "Xtreme Fitness Gliwice (404)"
+  ]
+ }
+}

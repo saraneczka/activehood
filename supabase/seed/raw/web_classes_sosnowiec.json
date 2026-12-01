@@ -1,0 +1,156 @@
+{
+ "city": "Sosnowiec",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "792d73e1-5b66-4243-984d-f2f1073abcba",
+   "name": "Sport Poziom 450",
+   "source_url": "https://www.poziom450.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje wspinaczkowe dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od 3. roku życia."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje i kursy wspinaczkowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Szkolenia dla początkujących",
+     "level": "beginner",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "c955e091-8b6f-4877-8e5f-1a714fb20499",
+   "name": "Wow body studio (Aura Studio)",
+   "source_url": "https://aurastudiososnowiec.pl/",
+   "classes": [
+    {
+     "activity": "Pilates",
+     "title": "Pilates – trening grupowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates – trening indywidualny",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates mat",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "Aura Fit & EMS – trening grupowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening personalny",
+     "title": "Trening indywidualny / EMS",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "874d134b-bde7-476f-8b29-0c5bb3532b8e",
+   "name": "GYM EL TORO",
+   "source_url": "https://gymeltoro.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Figura Extra",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Siłownia i trening siłowy",
+     "title": "Dźwigaj mądrze",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Trening obwodowy",
+     "title": "Trening obwodowy",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kalistenika",
+     "title": "Kalistenika",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kettlebell",
+     "title": "Kettle",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Twerk",
+     "title": "Twerk",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole dance",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole dance exotic",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "brak_konkretow": [
+   "Sosnowiecki Klub Karate – strona bez planu zajęć",
+   "Factory Squash & Fitness – brak nazw zajęć",
+   "My Fitness Place, Zdrofit Sezam, Fabryka Formy (→Zdrofit) – sieci bez oferty klubu",
+   "Pływalnie MOSiR – tylko wejścia"
+  ],
+  "zmiana_marki": [
+   "Wow body studio → przekierowanie na Aura Studio Sosnowiec"
+  ],
+  "do_sprawdzenia": [
+   "Well Fitness Sosnowiec – dwa obiekty w bazie z tym samym adresem strony; nie przypisano zajęć"
+  ]
+ }
+}
