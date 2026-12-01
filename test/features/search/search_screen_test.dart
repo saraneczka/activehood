@@ -2,6 +2,8 @@ import 'package:activehood/features/location/data/cities_repository.dart';
 import 'package:activehood/features/location/data/location_prefs.dart';
 import 'package:activehood/features/location/data/location_service.dart';
 import 'package:activehood/features/location/domain/user_location.dart';
+import 'package:activehood/features/places/data/places_repository.dart';
+import 'package:activehood/features/places/domain/place_result.dart';
 import 'package:activehood/features/search/data/classes_repository.dart';
 import 'package:activehood/features/search/domain/class_result.dart';
 import 'package:activehood/features/search/presentation/search_screen.dart';
@@ -9,14 +11,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-class _FakeRepo implements ClassesRepository {
-  _FakeRepo(this.results);
+class _FakePlaces implements PlacesRepository {
+  _FakePlaces(this.results);
 
-  final List<ClassResult> results;
+  final List<PlaceResult> results;
   final calls = <Map<String, Object?>>[];
 
   @override
-  Future<List<ClassResult>> searchNearby({
+  Future<List<PlaceResult>> searchNearby({
     required double lat,
     required double lng,
     required int radiusM,
@@ -35,7 +37,9 @@ class _FakeRepo implements ClassesRepository {
     });
     return results;
   }
+}
 
+class _FakeCatalog implements ClassesRepository {
   @override
   Future<List<ActivityCategory>> activityCatalog() async => const [
     ActivityCategory(
@@ -104,21 +108,23 @@ class _FakeCities implements CitiesRepository {
   ];
 }
 
-final _yoga = ClassResult.fromMap({
-  'class_id': 'c1',
-  'title': 'Joga poranna',
-  'activity': 'Joga',
-  'level': 'beginner',
-  'format': 'group',
-  'price_pln': 40,
-  'schedule_note': 'pon/śr 8:00',
-  'place_id': 'p1',
-  'place_name': 'Studio Om',
-  'address': 'ul. Prosta 1',
-  'place_lat': 50.34,
-  'place_lng': 18.91,
-  'distance_m': 820,
-});
+PlaceResult _place(String name, double distanceM, int classes) =>
+    PlaceResult.fromMap({
+      'place_id': name,
+      'name': name,
+      'address': 'ul. Prosta 1',
+      'city': 'Bytom',
+      'place_lat': 50.34,
+      'place_lng': 18.91,
+      'phone': null,
+      'website': null,
+      'classes_count': classes,
+      'distance_m': distanceM,
+      'categories': classes > 0 ? ['Joga i pilates'] : ['Woda'],
+    });
+
+final _pool = _place('Basen Miejski', 300, 0);
+final _studio = _place('Studio Om', 820, 2);
 
 const _bytom = UserLocation(
   lat: 50.35,
@@ -129,22 +135,27 @@ const _bytom = UserLocation(
 
 class _Deps {
   _Deps(this.repo, this.gps, this.prefs);
-  final _FakeRepo repo;
+  final _FakePlaces repo;
   final _FakeGps gps;
   final _FakePrefs prefs;
 }
 
 Future<_Deps> _pump(
   WidgetTester tester, {
-  List<ClassResult> results = const [],
+  List<PlaceResult> results = const [],
   _FakeGps? gps,
   UserLocation? saved,
 }) async {
-  final deps = _Deps(_FakeRepo(results), gps ?? _FakeGps(), _FakePrefs(saved));
+  final deps = _Deps(
+    _FakePlaces(results),
+    gps ?? _FakeGps(),
+    _FakePrefs(saved),
+  );
   await tester.pumpWidget(
     ProviderScope(
       overrides: [
-        classesRepositoryProvider.overrideWithValue(deps.repo),
+        placesRepositoryProvider.overrideWithValue(deps.repo),
+        classesRepositoryProvider.overrideWithValue(_FakeCatalog()),
         locationServiceProvider.overrideWithValue(deps.gps),
         locationPrefsProvider.overrideWithValue(deps.prefs),
         citiesRepositoryProvider.overrideWithValue(_FakeCities()),
@@ -168,11 +179,40 @@ void main() {
   });
 
   testWidgets('zapamiętana miejscowość: szuka wokół niej', (tester) async {
-    final d = await _pump(tester, results: [_yoga], saved: _bytom);
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
     expect(find.text('Bytom'), findsOneWidget);
-    expect(find.text('Joga poranna'), findsOneWidget);
+    expect(find.text('Studio Om'), findsOneWidget);
     expect(find.text('820 m'), findsOneWidget);
     expect(d.repo.calls.single['lat'], 50.35);
+  });
+
+  testWidgets('lista: obiekty z zajęciami na górze, potem wg odległości', (
+    tester,
+  ) async {
+    await _pump(tester, results: [_pool, _studio], saved: _bytom);
+    final studioY = tester.getTopLeft(find.text('Studio Om')).dy;
+    final poolY = tester.getTopLeft(find.text('Basen Miejski')).dy;
+    expect(studioY, lessThan(poolY));
+    expect(find.text('2 zajęcia'), findsOneWidget);
+    expect(find.text('Woda'), findsOneWidget); // kategorie obiektu
+  });
+
+  testWidgets('kliknięcie obiektu otwiera jego kartę', (tester) async {
+    await _pump(tester, results: [_pool], saved: _bytom);
+    await tester.tap(find.text('Basen Miejski'));
+    await tester.pumpAndSettle();
+    expect(find.text('Trasa'), findsOneWidget);
+    expect(find.textContaining('Brak zajęć w aplikacji'), findsOneWidget);
+  });
+
+  testWidgets('pusty wynik z filtrem zajęć: komunikat o filtrach', (
+    tester,
+  ) async {
+    await _pump(tester, saved: _bytom);
+    expect(find.textContaining('Brak obiektów sportowych'), findsOneWidget);
+    await tester.tap(find.widgetWithText(FilterChip, 'Grupowe'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Zmień filtry'), findsOneWidget);
   });
 
   testWidgets('zgoda udzielona wcześniej: używa GPS bez pytania', (
@@ -180,7 +220,7 @@ void main() {
   ) async {
     final d = await _pump(
       tester,
-      results: [_yoga],
+      results: [_pool, _studio],
       gps: _FakeGps(permitted: true),
     );
     expect(find.text(UserLocation.gpsLabel), findsOneWidget);
@@ -191,7 +231,7 @@ void main() {
   testWidgets('ręczne wpisanie miejscowości (bez polskich znaków)', (
     tester,
   ) async {
-    final d = await _pump(tester, results: [_yoga]);
+    final d = await _pump(tester, results: [_pool, _studio]);
     await tester.tap(find.text('Wybierz miejscowość'));
     await tester.pumpAndSettle();
 
@@ -202,7 +242,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Czeladź'), findsOneWidget); // w pasku lokalizacji
-    expect(find.text('Joga poranna'), findsOneWidget);
+    expect(find.text('Studio Om'), findsOneWidget);
     expect(d.prefs.stored?.label, 'Czeladź');
     expect(d.repo.calls.single['lat'], 50.32);
   });
@@ -229,7 +269,7 @@ void main() {
   });
 
   testWidgets('zmiana filtra ponawia wyszukiwanie', (tester) async {
-    final d = await _pump(tester, results: [_yoga], saved: _bytom);
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
     expect(d.repo.calls, hasLength(1));
     await tester.tap(find.widgetWithText(FilterChip, 'Indywidualne'));
     await tester.pumpAndSettle();
@@ -239,7 +279,7 @@ void main() {
   testWidgets('kategoria z wyszukiwarki → druga lista z rodzajami', (
     tester,
   ) async {
-    final d = await _pump(tester, results: [_yoga], saved: _bytom);
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
     expect(find.byType(ChoiceChip), findsNothing);
 
     await tester.tap(find.text('Aktywność'));
@@ -263,7 +303,7 @@ void main() {
   testWidgets('wpisanie podkategorii bez polskich znaków wybiera ją od razu', (
     tester,
   ) async {
-    final d = await _pump(tester, results: [_yoga], saved: _bytom);
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
     await tester.tap(find.text('Aktywność'));
     await tester.pumpAndSettle();
 

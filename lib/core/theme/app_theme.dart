@@ -7,6 +7,10 @@ abstract final class AppTheme {
   static ThemeData get light => _build(Brightness.light);
   static ThemeData get dark => _build(Brightness.dark);
 
+  /// Jasna paleta niezależnie od motywu — do elementów rysowanych na
+  /// kafelkach mapy, które zawsze są jasne.
+  static final mapScheme = ColorScheme.fromSeed(seedColor: _seed);
+
   static ThemeData _build(Brightness brightness) {
     final scheme = ColorScheme.fromSeed(
       seedColor: _seed,

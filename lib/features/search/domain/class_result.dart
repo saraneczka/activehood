@@ -1,3 +1,4 @@
+import '../../../core/text/format_distance.dart';
 import '../../../core/text/search_normalize.dart';
 
 /// Jeden wiersz zwracany przez RPC `search_classes_nearby`.
@@ -52,9 +53,7 @@ class ClassResult {
     distanceM: (m['distance_m'] as num).toDouble(),
   );
 
-  String get distanceLabel => distanceM < 1000
-      ? '${distanceM.round()} m'
-      : '${(distanceM / 1000).toStringAsFixed(1)} km';
+  String get distanceLabel => formatDistance(distanceM);
 }
 
 /// Rodzaj aktywności (podkategoria), np. „Salsa / bachata”.

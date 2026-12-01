@@ -1,6 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../location/application/location_providers.dart';
 import '../data/classes_repository.dart';
 import '../domain/class_result.dart';
 
@@ -21,6 +20,14 @@ class SearchFilters {
   final String? level;
   final String? format;
   final int radiusKm;
+
+  /// Czy wybrano filtr dotyczący zajęć (wtedy liczą się tylko obiekty
+  /// z pasującymi zajęciami).
+  bool get hasClassFilters =>
+      categoryId != null ||
+      activityTypeId != null ||
+      level != null ||
+      format != null;
 
   static const radiusOptionsKm = [1, 3, 5, 10, 25];
 }
@@ -81,21 +88,16 @@ final activityCatalogProvider = FutureProvider<List<ActivityCategory>>((
   }
 });
 
-/// Wyniki wyszukiwania — przeliczane przy zmianie filtrów lub lokalizacji.
-/// Bez wybranej lokalizacji: pusta lista (ekran pokazuje wtedy zachętę do wyboru).
-final searchResultsProvider = FutureProvider<List<ClassResult>>((ref) async {
-  final filters = ref.watch(searchFiltersProvider);
-  final location = await ref.watch(locationControllerProvider.future);
-  if (location == null) return const [];
-  return ref
-      .watch(classesRepositoryProvider)
-      .searchNearby(
-        lat: location.lat,
-        lng: location.lng,
-        radiusM: filters.radiusKm * 1000,
-        categoryId: filters.categoryId,
-        activityTypeId: filters.activityTypeId,
-        level: filters.level,
-        format: filters.format,
-      );
-});
+/// Widok wyników: lista zajęć albo mapa obiektów.
+enum SearchView { list, map }
+
+class SearchViewNotifier extends Notifier<SearchView> {
+  @override
+  SearchView build() => SearchView.list;
+
+  void set(SearchView view) => state = view;
+}
+
+final searchViewProvider = NotifierProvider<SearchViewNotifier, SearchView>(
+  SearchViewNotifier.new,
+);
