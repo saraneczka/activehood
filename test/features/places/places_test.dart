@@ -1,5 +1,6 @@
 import 'package:activehood/core/text/plural_pl.dart';
 import 'package:activehood/core/utils/external_links.dart';
+import 'package:activehood/features/places/domain/place_details.dart';
 import 'package:activehood/features/places/domain/place_result.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -54,5 +55,33 @@ void main() {
       phoneUri('+48 32 123 45 67; 600 100 200').toString(),
       'tel:+48321234567',
     );
+  });
+
+  test('PlaceDetails.fromMap i cena', () {
+    final d = PlaceDetails.fromMap({
+      'place_id': 'p',
+      'name': '',
+      'place_lat': 50.0,
+      'place_lng': 19.0,
+      'source': 'manual',
+      'classes': [
+        {'class_id': 'c', 'title': 'Salsa', 'price_pln': 45.5},
+        {
+          'class_id': 'd',
+          'title': 'Zumba',
+          'price_pln': 30,
+          'source': 'web',
+          'source_url': 'https://studio.pl/zajecia',
+          'checked_at': '2026-12-01',
+        },
+      ],
+    });
+    expect(d.displayName, 'Obiekt sportowy');
+    expect(d.isFromOsm, isFalse);
+    expect(d.categories, isEmpty);
+    expect(d.classes.map((c) => c.priceLabel), ['45,50 zł', '30 zł']);
+    expect(d.classes.first.isFromWeb, isFalse);
+    expect(d.classes.last.isFromWeb, isTrue);
+    expect(d.classes.last.checkedAt, DateTime(2026, 12, 1));
   });
 }

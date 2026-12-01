@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../location/application/location_providers.dart';
 import '../../search/application/search_providers.dart';
 import '../data/places_repository.dart';
+import '../domain/place_details.dart';
 import '../domain/place_result.dart';
 
 /// Obiekty na mapę — te same filtry i lokalizacja co lista zajęć.
@@ -22,3 +23,8 @@ final placesResultsProvider = FutureProvider<List<PlaceResult>>((ref) async {
         format: filters.format,
       );
 });
+
+/// Karta obiektu (dane + pełna oferta zajęć).
+final placeDetailsProvider = FutureProvider.family<PlaceDetails?, String>(
+  (ref, placeId) => ref.watch(placesRepositoryProvider).details(placeId),
+);

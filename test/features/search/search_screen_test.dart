@@ -1,12 +1,13 @@
+import 'package:activehood/core/router/app_router.dart';
 import 'package:activehood/features/location/data/cities_repository.dart';
 import 'package:activehood/features/location/data/location_prefs.dart';
 import 'package:activehood/features/location/data/location_service.dart';
 import 'package:activehood/features/location/domain/user_location.dart';
 import 'package:activehood/features/places/data/places_repository.dart';
+import 'package:activehood/features/places/domain/place_details.dart';
 import 'package:activehood/features/places/domain/place_result.dart';
 import 'package:activehood/features/search/data/classes_repository.dart';
 import 'package:activehood/features/search/domain/class_result.dart';
-import 'package:activehood/features/search/presentation/search_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -36,6 +37,41 @@ class _FakePlaces implements PlacesRepository {
       'activityTypeId': activityTypeId,
     });
     return results;
+  }
+
+  final detailsCalls = <String>[];
+
+  @override
+  Future<PlaceDetails?> details(String placeId) async {
+    detailsCalls.add(placeId);
+    return PlaceDetails.fromMap({
+      'place_id': placeId,
+      'name': placeId,
+      'address': 'ul. Prosta 1',
+      'city': 'Bytom',
+      'place_lat': 50.34,
+      'place_lng': 18.91,
+      'website': 'studio.pl',
+      'source': 'osm',
+      'categories': ['Joga i pilates'],
+      'classes': placeId == 'Studio Om'
+          ? [
+              {
+                'class_id': 'c1',
+                'title': 'Joga poranna',
+                'activity': 'Joga',
+                'category': 'Joga i pilates',
+                'level': 'beginner',
+                'format': 'group',
+                'price_pln': 40,
+                'schedule_note': 'pon/śr 8:00',
+                'source': 'web',
+                'source_url': 'https://studio.pl/zajecia',
+                'checked_at': '2026-12-01',
+              },
+            ]
+          : [],
+    });
   }
 }
 
@@ -160,7 +196,7 @@ Future<_Deps> _pump(
         locationPrefsProvider.overrideWithValue(deps.prefs),
         citiesRepositoryProvider.overrideWithValue(_FakeCities()),
       ],
-      child: const MaterialApp(home: SearchScreen()),
+      child: MaterialApp.router(routerConfig: createRouter()),
     ),
   );
   await tester.pumpAndSettle();
@@ -197,12 +233,39 @@ void main() {
     expect(find.text('Woda'), findsOneWidget); // kategorie obiektu
   });
 
-  testWidgets('kliknięcie obiektu otwiera jego kartę', (tester) async {
+  testWidgets('kliknięcie obiektu otwiera ekran karty z pełną ofertą', (
+    tester,
+  ) async {
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
+    await tester.tap(find.text('Studio Om'));
+    await tester.pumpAndSettle();
+
+    expect(d.repo.detailsCalls, ['Studio Om']);
+    expect(find.text('Oferta · 1 zajęcia'), findsOneWidget);
+    expect(find.text('Joga poranna'), findsOneWidget);
+    expect(find.text('40 zł'), findsOneWidget);
+    expect(find.text('pon/śr 8:00'), findsOneWidget);
+    expect(
+      find.text('Ze strony obiektu · sprawdzono 01.12.2026'),
+      findsOneWidget,
+    );
+    expect(find.text('Strona www'), findsOneWidget);
+    expect(find.textContaining('OpenStreetMap contributors'), findsWidgets);
+
+    // powrót do listy
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('Basen Miejski'), findsOneWidget);
+  });
+
+  testWidgets('karta obiektu bez zajęć: komunikat o braku oferty', (
+    tester,
+  ) async {
     await _pump(tester, results: [_pool], saved: _bytom);
     await tester.tap(find.text('Basen Miejski'));
     await tester.pumpAndSettle();
-    expect(find.text('Trasa'), findsOneWidget);
-    expect(find.textContaining('Brak zajęć w aplikacji'), findsOneWidget);
+    expect(find.text('Oferta'), findsOneWidget);
+    expect(find.textContaining('nie ma jeszcze zajęć'), findsOneWidget);
   });
 
   testWidgets('pusty wynik z filtrem zajęć: komunikat o filtrach', (

@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../core/router/app_router.dart';
 import '../../../core/text/plural_pl.dart';
 import '../../../core/widgets/info_tag.dart';
 import '../../../core/utils/external_links.dart';
@@ -84,6 +86,15 @@ class _PlaceSheet extends StatelessWidget {
               spacing: 8,
               runSpacing: 8,
               children: [
+                FilledButton.icon(
+                  onPressed: () {
+                    final router = GoRouter.of(context);
+                    Navigator.of(context).pop();
+                    router.push(AppRoutes.place(place.placeId), extra: place);
+                  },
+                  icon: const Icon(Icons.storefront),
+                  label: const Text('Szczegóły i oferta'),
+                ),
                 FilledButton.tonalIcon(
                   onPressed: () =>
                       _open(context, directionsUri(place.lat, place.lng)),

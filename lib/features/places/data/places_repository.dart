@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../../core/supabase/supabase_provider.dart';
+import '../domain/place_details.dart';
 import '../domain/place_result.dart';
 
 class PlacesRepository {
@@ -35,6 +36,17 @@ class PlacesRepository {
     return rows
         .map((r) => PlaceResult.fromMap(r as Map<String, dynamic>))
         .toList();
+  }
+
+  /// Karta obiektu z pełną ofertą zajęć; `null`, gdy obiekt nie istnieje.
+  Future<PlaceDetails?> details(String placeId) async {
+    final row = await _db.rpc(
+      'get_place_details',
+      params: {'p_place_id': placeId},
+    );
+    return row == null
+        ? null
+        : PlaceDetails.fromMap(row as Map<String, dynamic>);
   }
 }
 

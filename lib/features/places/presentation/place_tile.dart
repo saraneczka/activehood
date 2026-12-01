@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../core/router/app_router.dart';
 import '../../../core/text/plural_pl.dart';
 import '../domain/place_result.dart';
-import 'place_sheet.dart';
 
-/// Wiersz listy obiektów; kliknięcie otwiera kartę obiektu.
+/// Wiersz listy obiektów; kliknięcie otwiera ekran karty obiektu.
 class PlaceTile extends StatelessWidget {
   const PlaceTile(this.place, {super.key});
 
@@ -16,7 +17,7 @@ class PlaceTile extends StatelessWidget {
     final scheme = theme.colorScheme;
     final p = place;
     return ListTile(
-      onTap: () => showPlaceSheet(context, p),
+      onTap: () => context.push(AppRoutes.place(p.placeId), extra: p),
       leading: CircleAvatar(
         backgroundColor: p.hasClasses
             ? scheme.primaryContainer
@@ -52,7 +53,14 @@ class PlaceTile extends StatelessWidget {
             ),
         ],
       ),
-      trailing: Text(p.distanceLabel, style: theme.textTheme.labelLarge),
+      trailing: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(p.distanceLabel, style: theme.textTheme.labelLarge),
+          const SizedBox(width: 4),
+          Icon(Icons.chevron_right, color: scheme.onSurfaceVariant),
+        ],
+      ),
     );
   }
 }

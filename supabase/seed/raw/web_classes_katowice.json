@@ -1,0 +1,911 @@
+{
+ "city": "Katowice",
+ "checked_at": "2026-12-01",
+ "places": [
+  {
+   "place_id": "b003ee62-f0af-49eb-a1e6-cedfde7e34ff",
+   "name": "Joga Życia Katowice",
+   "source_url": "https://jogazycia.pl/",
+   "classes": [
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Joga w ciąży",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "wt 10:30, pt 11:15",
+     "description": "Łagodny ruch, ćwiczenia oddechowe i odpoczynek."
+    },
+    {
+     "activity": "Zajęcia dla kobiet w ciąży",
+     "title": "Strong Mum – trening wzmacniający w ciąży",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 16:00"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga od podstaw",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dla wszystkich",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga dynamiczna",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga – zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    }
+   ]
+  },
+  {
+   "place_id": "1ac824c6-207e-43ea-b717-886fbcb550ee",
+   "name": "Savitri Yoga",
+   "source_url": "https://savitriyoga.pl/zajecia/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Sivananda Yoga",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "description": "Tradycyjna, łagodna joga hatha."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Kundalini Joga",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Aerial Yoga",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "description": "Joga w hamakach."
+    },
+    {
+     "activity": "Joga w hamakach (aerial yoga)",
+     "title": "Hammock Relaxation Therapy",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "description": "Ćwiczenia rozluźniające w hamakach i relaks przy misach tybetańskich."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Terapeutyczna Joga Kręgosłupa",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "description": "Dla osób z bólami pleców i pracujących w pozycji siedzącej."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Hatha Yoga Flow",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Wheel Yoga Flow",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "description": "Joga z użyciem koła."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga w Menopauzie",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Nirvana Body & Mind System",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "description": "Oddech, pilates, joga i relaks."
+    },
+    {
+     "activity": "Medytacja",
+     "title": "Joga Nidra",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50
+    },
+    {
+     "activity": "Medytacja",
+     "title": "Medytacja i Oddech",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates Fusion",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 50,
+     "description": "Pilates z elementami treningu funkcjonalnego."
+    }
+   ]
+  },
+  {
+   "place_id": "dce5d72e-5477-4e70-93c5-e5c558139be7",
+   "name": "Pro Pilates Reformer Studio",
+   "source_url": "https://propilates.pl/",
+   "classes": [
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates FLOW 1",
+     "level": "beginner",
+     "format": "group",
+     "description": "Reformer i chair."
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates FLOW 2",
+     "level": "intermediate",
+     "format": "group",
+     "description": "Dla osób, które opanowały podstawy."
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates JUMP",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Z platformą jump board, elementy cardio."
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates RESTORE",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Wieczorne zajęcia relaksacyjne."
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Private / Rehab",
+     "level": "all_levels",
+     "format": "individual",
+     "description": "Trening 1:1, także pre-rehabilitacyjny."
+    }
+   ]
+  },
+  {
+   "place_id": "40d16bfe-e385-4a5c-8662-2f29b2074e0f",
+   "name": "Monross Pole Dance Academy",
+   "source_url": "https://monrossacademy.pl/",
+   "classes": [
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance Intro",
+     "level": "beginner",
+     "format": "group",
+     "description": "Kurs 6 zajęć po 60 min, do 12 osób w grupie; 297 zł za kurs."
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance dla trenujących",
+     "level": "intermediate",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Art",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Spinning Pole",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Exotic Pole",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 100,
+     "description": "Zajęcia 90 min."
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole Dance dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Aerial (szarfy, koło)",
+     "title": "Acro Hoop",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "High heels",
+     "title": "High Heels",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Jazz",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Bachata",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 70
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Trening indywidualny",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 190,
+     "description": "60 min."
+    }
+   ]
+  },
+  {
+   "place_id": "7a8032a3-d2de-42f7-9d16-bcda71a88e7a",
+   "name": "Egurrola Dance Studio",
+   "source_url": "https://egurrola.com/lokalizacje/szkola-tanca-katowice/",
+   "classes": [
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Zabawy z Tańcem i Muzyką",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla 3-latków, zajęcia 45 min."
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Balet",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Taniec nowoczesny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Jazz / modern",
+     "title": "Jazz",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "High heels",
+     "title": "High Heels",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Latino Solo",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Gimnastyka / akrobatyka",
+     "title": "Akrobatyka",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "a1de7255-b574-4420-8d2e-64863e9ce49a",
+   "name": "Klub Tańca Awangarda",
+   "source_url": "https://awangarda.katowice.pl/cennik/",
+   "classes": [
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Taniec towarzyski użytkowy – kurs podstawowy",
+     "level": "beginner",
+     "format": "group",
+     "description": "Kurs 4-miesięczny, 1 lekcja (45 min) tygodniowo; 120 zł/mies."
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Latino solo",
+     "level": "all_levels",
+     "format": "group",
+     "description": "1 lekcja tygodniowo; 120 zł/mies."
+    },
+    {
+     "activity": "Salsa / bachata",
+     "title": "Salsa & Bachata",
+     "level": "all_levels",
+     "format": "group",
+     "description": "1 lekcja tygodniowo; 120 zł/mies."
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Klub Młodego Tancerza",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Dla dzieci 5–6 lat; 120 zł/mies."
+    },
+    {
+     "activity": "Zajęcia dla dzieci",
+     "title": "Taniec dla dzieci",
+     "level": "all_levels",
+     "format": "group",
+     "description": "2 lekcje tygodniowo; 240 zł/mies."
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Taniec sportowy – grupy klubowe",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Taniec towarzyski",
+     "title": "Lekcja indywidualna",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 200,
+     "description": "45 min, cena za osobę lub parę."
+    }
+   ]
+  },
+  {
+   "place_id": "d5e2940a-d5b7-4296-84e0-5cf748a770aa",
+   "name": "Nova Beng!",
+   "source_url": "https://novabeng.pl/",
+   "classes": [
+    {
+     "activity": "Pole dance",
+     "title": "Pole dance od podstaw",
+     "level": "beginner",
+     "format": "group",
+     "description": "Kurs od zera (bez wejść jednorazowych)."
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole dance dla trenujących",
+     "level": "intermediate",
+     "format": "group",
+     "price_pln": 65
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole dance dla nastolatek",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Teens 11–16 lat."
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Exotic od podstaw",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Exotic dla trenujących",
+     "level": "intermediate",
+     "format": "group",
+     "price_pln": 65
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Pole choreo",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 65
+    },
+    {
+     "activity": "Pole dance",
+     "title": "Spinning pole",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 65
+    },
+    {
+     "activity": "Aerial (szarfy, koło)",
+     "title": "Aerial hoop",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Barre",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "25f19130-0d8f-45ac-96e5-dbf1f35e7c44",
+   "name": "Arabesque",
+   "source_url": "https://arabesque.edu.pl/",
+   "classes": [
+    {
+     "activity": "Balet / Barre",
+     "title": "Baby Ballerina",
+     "level": "all_levels",
+     "format": "group",
+     "schedule_note": "pon 17:15–18:00, wt 15:30–16:15",
+     "description": "Grupy dla 2-latków."
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Szkoła baletowa – etap przedszkolny",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Balet / Barre",
+     "title": "Szkoła baletowa – etap wczesnoszkolny",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "b9943b3a-2141-4c71-b785-8c10b4a309aa",
+   "name": "YouCanDoIt",
+   "source_url": "https://youcandoit.pl/",
+   "classes": [
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop Kids",
+     "level": "all_levels",
+     "format": "group",
+     "description": "6–9 lat."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop Junior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "10–12 lat."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop",
+     "level": "all_levels",
+     "format": "group",
+     "description": "12+."
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Hip Hop 21+",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "High heels",
+     "title": "High Heels",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Zajęcia dla zaawansowanych",
+     "level": "advanced",
+     "format": "group"
+    },
+    {
+     "activity": "Hip-hop",
+     "title": "Private class",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 159,
+     "description": "Lekcja indywidualna 60 min."
+    }
+   ]
+  },
+  {
+   "place_id": "6f0bef04-d0f0-4d67-a32b-bfd7826b7130",
+   "name": "Joga Ju-Jitsu",
+   "source_url": "http://jogakatowice.pl/",
+   "classes": [
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "advanced",
+     "format": "group",
+     "description": "Małe grupy (do 6–8 osób) lub zajęcia indywidualne; zaawansowane asany."
+    },
+    {
+     "activity": "Ju-jitsu",
+     "title": "Ju-Jitsu",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Od poziomu podstawowego do zaawansowanego."
+    }
+   ]
+  },
+  {
+   "place_id": "8efde4c4-4250-4493-b43f-b0e87bca6730",
+   "name": "LIMBO Bouldering",
+   "source_url": "https://www.limbobouldering.pl",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcje wspinaczkowe",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Kilkuosobowe grupy z instruktorem."
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia wspinaczkowe dla dzieci",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual"
+    },
+    {
+     "activity": "Trening funkcjonalny",
+     "title": "FIT BOX Studio",
+     "level": "all_levels",
+     "format": "group",
+     "description": "Trening funkcjonalny."
+    }
+   ]
+  },
+  {
+   "place_id": "3012598d-15ff-4912-8cfa-991bbef19ae9",
+   "name": "BLOKatowice",
+   "source_url": "https://blokatowice.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Grupy dziecięce i młodzieżowe",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia wprowadzające dla dorosłych",
+     "level": "beginner",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Zajęcia indywidualne",
+     "level": "all_levels",
+     "format": "individual",
+     "price_pln": 180
+    }
+   ]
+  },
+  {
+   "place_id": "babb69f1-c5ee-46c4-9827-4ba8285a63b8",
+   "name": "Klub Wysokogórski w Katowicach",
+   "source_url": "http://kw.katowice.pl/",
+   "classes": [
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Kurs wspinaczki skalnej",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Wspinaczka / bouldering",
+     "title": "Sekcja wspinaczki sportowej",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "2501ec88-664d-445a-ab4d-f1d30f7edeac",
+   "name": "CityFit Katowice",
+   "source_url": "https://cityfit.pl/kluby/katowice/",
+   "classes": [
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    },
+    {
+     "activity": "Cardio",
+     "title": "Cardio & Shape",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBC",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    },
+    {
+     "activity": "TRX",
+     "title": "TRX",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    },
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    },
+    {
+     "activity": "Pilates",
+     "title": "Pilates",
+     "level": "all_levels",
+     "format": "group",
+     "description": "W cenie karnetu."
+    }
+   ]
+  },
+  {
+   "place_id": "4b3b9c72-7eba-498e-a779-525aaf1c5f3b",
+   "name": "Well Fitness Katowice Korfantego",
+   "source_url": "https://wellfitness.pl/silownia/katowice/korfantego",
+   "classes": [
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Aktywny Senior",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "Fit Ball",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min."
+    },
+    {
+     "activity": "Zajęcia fitness",
+     "title": "TBW – trening całego ciała",
+     "level": "all_levels",
+     "format": "group",
+     "description": "55 min."
+    },
+    {
+     "activity": "Pilates reformer",
+     "title": "Pilates na reformerach",
+     "level": "all_levels",
+     "format": "group",
+     "price_pln": 59,
+     "description": "Płatne dodatkowo."
+    }
+   ]
+  },
+  {
+   "place_id": "86f1e0b0-0931-49a9-aec3-f5a882636e3f",
+   "name": "Smart Gym",
+   "source_url": "https://smartgym.club/katowice-wodospady",
+   "classes": [
+    {
+     "activity": "Stretching",
+     "title": "Stretching",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Muay Thai",
+     "title": "Muay Thai",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zajęcia dla seniorów",
+     "title": "Smart Senior",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Step",
+     "title": "Step fun",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "TRX",
+     "title": "TRX",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Kickboxing",
+     "title": "Kickboxing",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Boks",
+     "title": "Boks",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Brazylijskie jiu-jitsu (BJJ)",
+     "title": "BJJ",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tabata",
+     "title": "Tabata",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Crossfit / Cross training",
+     "title": "Cross training",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  },
+  {
+   "place_id": "7d76571a-7e89-4fbe-afa1-dbff7f9f510a",
+   "name": "Gym For You",
+   "source_url": "https://gymforyou.pl/katowice/",
+   "classes": [
+    {
+     "activity": "Zumba",
+     "title": "Zumba",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Joga (hatha, vinyasa, ashtanga, yin, power)",
+     "title": "Joga",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Tabata",
+     "title": "Tabata + brzuch",
+     "level": "all_levels",
+     "format": "group"
+    },
+    {
+     "activity": "Zdrowy kręgosłup",
+     "title": "Zdrowy kręgosłup",
+     "level": "all_levels",
+     "format": "group"
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "nie_dziala_strona": [
+   "Klub Tańca Carmen (ktcarmen.com)",
+   "CrossFit (crossfithussars.pl)",
+   "Międzyszkolny Ośrodek Sportowy (mos.katowice.pl)"
+  ],
+  "blokuje_pobieranie": [
+   "B-Fit Klub Fitness (403)",
+   "Kopalnia Futbolu (406)",
+   "Panorama fitness (błąd certyfikatu)"
+  ],
+  "facebook": [
+   "Surja Joga Maria Puls",
+   "MMAtadores Katowice"
+  ],
+  "zamkniete": [
+   "Squash Arena – strona: 31.07.2026 ostatni dzień działania klubu"
+  ],
+  "zmiana_marki": [
+   "Fabryka Formy Katowice 3 Stawy → przekierowanie na Zdrofit Katowice 3 Stawy"
+  ],
+  "brak_konkretow": [
+   "Zdrofit (4 kluby) – tylko ogólne przykłady zajęć dla całej sieci; grafik w systemie zewnętrznym",
+   "McFit",
+   "Altus Fitness",
+   "La Clave – grafik w podstronach dni bez nazw kursów",
+   "Balety – brak adresu i opisu",
+   "Odnowa PULS, lodowiska, obiekty MOSiR, strzelnica, Maroko, Black 8 – brak zajęć do dodania"
+  ],
+  "do_sprawdzenia": [
+   "Joga Życia (Świętego Jacka 1) – strona podaje tylko adres Francuska 12; zajęcia przypisane do obiektu przy Francuskiej"
+  ]
+ }
+}
