@@ -3,6 +3,7 @@ import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../../../core/errors/user_error.dart';
 import '../../../core/text/plural_pl.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/utils/external_links.dart';
@@ -38,9 +39,11 @@ class PlaceDetailsScreen extends ConsumerWidget {
           icon: Icons.search_off,
           text: 'Nie znaleziono tego obiektu.\nMógł zostać usunięty.',
         ),
-        AsyncError() => _Message(
+        AsyncError(:final error) => _Message(
           icon: Icons.cloud_off,
-          text: 'Nie udało się pobrać danych obiektu.',
+          text:
+              'Nie udało się pobrać danych obiektu.\n'
+              '${UserError.from(error).message}',
           action: FilledButton(
             onPressed: () => ref.invalidate(placeDetailsProvider(placeId)),
             child: const Text('Spróbuj ponownie'),

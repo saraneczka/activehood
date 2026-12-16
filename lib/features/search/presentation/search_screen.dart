@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/errors/user_error.dart';
+import '../../../core/widgets/status_message.dart';
 import '../../location/application/location_providers.dart';
 import '../../location/presentation/location_bar.dart';
 import '../../location/presentation/location_picker_sheet.dart';
@@ -93,41 +95,61 @@ class _PlacesList extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final results = ref.watch(placesResultsProvider);
     final filters = ref.watch(searchFiltersProvider);
+    final notifier = ref.read(searchFiltersProvider.notifier);
     return results.when(
       loading: () => const Center(child: CircularProgressIndicator()),
-      error: (e, _) => Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(
-                'Nie udało się pobrać obiektów.\n$e',
-                textAlign: TextAlign.center,
-              ),
-              const SizedBox(height: 12),
-              FilledButton(
-                onPressed: () => ref.invalidate(placesResultsProvider),
-                child: const Text('Spróbuj ponownie'),
-              ),
-            ],
-          ),
-        ),
-      ),
+      error: (e, _) {
+        final err = UserError.from(e);
+        return StatusMessage(
+          icon: err.icon,
+          title: err.title,
+          message: err.message,
+          actions: [
+            FilledButton.icon(
+              onPressed: () => ref.invalidate(placesResultsProvider),
+              icon: const Icon(Icons.refresh),
+              label: const Text('Spróbuj ponownie'),
+            ),
+          ],
+        );
+      },
       data: (places) {
         if (places.isEmpty) {
-          return Center(
-            child: Padding(
-              padding: const EdgeInsets.all(24),
-              child: Text(
-                filters.hasClassFilters
-                    ? 'Brak obiektów z tą aktywnością w promieniu.\n'
-                          'Zmień filtry albo zwiększ promień.'
-                    : 'Brak obiektów sportowych w promieniu.\n'
-                          'Spróbuj zwiększyć promień.',
-                textAlign: TextAlign.center,
-              ),
-            ),
+          final wider = filters.widerRadiusKm;
+          return StatusMessage(
+            icon: Icons.search_off,
+            title: filters.hasClassFilters
+                ? 'Brak obiektów z wybranymi zajęciami'
+                : 'Brak obiektów sportowych w okolicy',
+            message: switch ((filters.hasClassFilters, wider)) {
+              (true, _) =>
+                'W promieniu ${filters.radiusKm} km nic nie pasuje. '
+                    'Zmień filtry albo poszukaj dalej.',
+              (false, null) =>
+                'Nie mamy jeszcze obiektów w tej okolicy. '
+                    'Spróbuj pobliskiej większej miejscowości.',
+              (false, _) =>
+                'W promieniu ${filters.radiusKm} km nie ma obiektów.',
+            },
+            actions: [
+              if (wider != null)
+                FilledButton.icon(
+                  onPressed: notifier.widenRadius,
+                  icon: const Icon(Icons.zoom_out_map),
+                  label: Text('Szukaj do $wider km'),
+                ),
+              if (filters.hasClassFilters)
+                OutlinedButton(
+                  onPressed: notifier.clearClassFilters,
+                  child: const Text('Wyczyść filtry'),
+                )
+              else if (wider == null)
+                OutlinedButton.icon(
+                  onPressed: () => showLocationPicker(context),
+                  icon: const Icon(Icons.location_city_outlined),
+                  label: const Text('Zmień miejscowość'),
+                ),
+            ],
           );
         }
         final sorted = [

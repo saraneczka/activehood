@@ -6,6 +6,7 @@ import 'package:flutter_map_marker_cluster/flutter_map_marker_cluster.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../../../core/errors/user_error.dart';
 import '../../../core/text/plural_pl.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/utils/external_links.dart';
@@ -119,6 +120,7 @@ class PlacesMap extends ConsumerWidget {
             alignment: Alignment.topLeft,
             child: results.hasError && !results.isLoading
                 ? _ErrorBanner(
+                    error: UserError.from(results.error!),
                     onRetry: () => ref.invalidate(placesResultsProvider),
                   )
                 : results.hasValue
@@ -269,8 +271,9 @@ class _Summary extends StatelessWidget {
 }
 
 class _ErrorBanner extends StatelessWidget {
-  const _ErrorBanner({required this.onRetry});
+  const _ErrorBanner({required this.error, required this.onRetry});
 
+  final UserError error;
   final VoidCallback onRetry;
 
   @override
@@ -281,7 +284,9 @@ class _ErrorBanner extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          const Text('Nie udało się pobrać obiektów.'),
+          Icon(error.icon, size: 20),
+          const SizedBox(width: 8),
+          Flexible(child: Text(error.title)),
           TextButton(onPressed: onRetry, child: const Text('Ponów')),
         ],
       ),

@@ -18,7 +18,7 @@ final placesResultsProvider = FutureProvider<List<PlaceResult>>((ref) async {
         lng: location.lng,
         radiusM: filters.radiusKm * 1000,
         categoryId: filters.categoryId,
-        activityTypeId: filters.activityTypeId,
+        activityTypeIds: filters.activityTypeIds,
         level: filters.level,
         format: filters.format,
       );

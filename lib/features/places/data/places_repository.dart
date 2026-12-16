@@ -11,13 +11,14 @@ class PlacesRepository {
   final SupabaseClient _db;
 
   /// Obiekty w promieniu. Z filtrem aktywności: obiekty z tą kategorią
-  /// albo z pasującymi zajęciami; z poziomem/formą: tylko obiekty z zajęciami.
+  /// albo z zajęciami któregoś z wybranych rodzajów; z poziomem/formą:
+  /// tylko obiekty z pasującymi zajęciami.
   Future<List<PlaceResult>> searchNearby({
     required double lat,
     required double lng,
     required int radiusM,
     int? categoryId,
-    int? activityTypeId,
+    Set<int> activityTypeIds = const {},
     String? level,
     String? format,
   }) async {
@@ -28,9 +29,11 @@ class PlacesRepository {
         'lng': lng,
         'radius_m': radiusM,
         'p_category_id': categoryId,
-        'p_activity_type_id': activityTypeId,
         'p_level': level,
         'p_format': format,
+        // tylko gdy wybrano rodzaje — bez nich działa też starsza wersja RPC
+        if (activityTypeIds.isNotEmpty)
+          'p_activity_type_ids': activityTypeIds.toList()..sort(),
       },
     ) as List<dynamic>;
     return rows

@@ -10,3 +10,7 @@ String pluralPl(int n, String one, String few, String many) {
 /// „zajęcia” to rzeczownik bez liczby pojedynczej: 1/2 zajęcia, 5 zajęć.
 String classesCountLabel(int n) =>
     '$n ${pluralPl(n, 'zajęcia', 'zajęcia', 'zajęć')}';
+
+/// „1 rodzaj”, „3 rodzaje”, „14 rodzajów”, „22 rodzaje”.
+String typesCountLabel(int n) =>
+    '$n ${pluralPl(n, 'rodzaj', 'rodzaje', 'rodzajów')}';

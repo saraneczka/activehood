@@ -12,16 +12,39 @@ void main() {
     final n = c.read(searchFiltersProvider.notifier);
 
     n.setCategory(5);
-    n.setActivityType(51);
+    n.selectActivity(categoryId: 5, activityTypeIds: {51, 52});
+    expect(c.read(searchFiltersProvider).activityTypeIds, {51, 52});
     n.setLevel('beginner');
     n.setRadius(10);
     n.setCategory(6);
 
     final f = c.read(searchFiltersProvider);
     expect(f.categoryId, 6);
-    expect(f.activityTypeId, isNull);
+    expect(f.activityTypeIds, isEmpty);
     expect(f.level, 'beginner');
     expect(f.radiusKm, 10);
+  });
+
+  test('licznik filtrów z arkusza, szukanie dalej i czyszczenie', () {
+    final c = ProviderContainer();
+    addTearDown(c.dispose);
+    final n = c.read(searchFiltersProvider.notifier);
+
+    expect(c.read(searchFiltersProvider).sheetFiltersCount, 0);
+    n.setCategory(5);
+    n.applySheet(level: 'beginner', format: null, radiusKm: 10);
+    expect(c.read(searchFiltersProvider).sheetFiltersCount, 2);
+
+    n.widenRadius();
+    expect(c.read(searchFiltersProvider).radiusKm, 25);
+    expect(c.read(searchFiltersProvider).widerRadiusKm, isNull);
+    n.widenRadius(); // już największy
+    expect(c.read(searchFiltersProvider).radiusKm, 25);
+
+    n.clearClassFilters();
+    final f = c.read(searchFiltersProvider);
+    expect(f.hasClassFilters, isFalse);
+    expect(f.radiusKm, 25);
   });
 
   test('ActivityCategory.fromMap sortuje rodzaje alfabetycznie', () {

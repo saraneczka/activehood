@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/text/plural_pl.dart';
 import '../../application/search_providers.dart';
 import '../../domain/class_result.dart';
 import 'category_icons.dart';
@@ -18,8 +19,14 @@ Future<void> showActivityPicker(BuildContext context) {
   );
 }
 
-/// Wyszukiwarka aktywności: jedno pole przeszukuje kategorie (np. „Taniec”)
-/// i rodzaje (np. „Salsa / bachata”). Bez frazy — lista kategorii.
+/// Wyszukiwarka aktywności.
+///
+/// Bez frazy: lista kategorii; kategoria z rodzajami rozwija się w miejscu
+/// i pokazuje wszystkie rodzaje do zaznaczenia (kilka naraz). Kategoria bez
+/// rodzajów i „Wszystkie aktywności” wybierają od razu.
+/// Z frazą: pasujące kategorie i rodzaje (rodzaje też do zaznaczenia).
+/// Rodzaje zaznacza się w obrębie jednej kategorii — zaznaczenie rodzaju
+/// z innej kategorii zaczyna wybór od nowa. Wybór obowiązuje po „Pokaż wyniki”.
 class ActivityPickerSheet extends ConsumerStatefulWidget {
   const ActivityPickerSheet({super.key});
 
@@ -31,9 +38,20 @@ class ActivityPickerSheet extends ConsumerStatefulWidget {
 class _ActivityPickerSheetState extends ConsumerState<ActivityPickerSheet> {
   final _query = TextEditingController();
 
+  /// Roboczy wybór (do „Pokaż wyniki”).
+  int? _categoryId;
+  Set<int> _typeIds = {};
+
+  /// Rozwinięta kategoria (najwyżej jedna).
+  int? _expandedId;
+
   @override
   void initState() {
     super.initState();
+    final f = ref.read(searchFiltersProvider);
+    _categoryId = f.categoryId;
+    _typeIds = {...f.activityTypeIds};
+    _expandedId = f.categoryId;
     _query.addListener(() => setState(() {}));
   }
 
@@ -43,18 +61,50 @@ class _ActivityPickerSheetState extends ConsumerState<ActivityPickerSheet> {
     super.dispose();
   }
 
-  void _select({int? categoryId, int? typeId}) {
+  void _apply() {
     ref
         .read(searchFiltersProvider.notifier)
-        .selectActivity(categoryId: categoryId, activityTypeId: typeId);
+        .selectActivity(categoryId: _categoryId, activityTypeIds: _typeIds);
     Navigator.of(context).pop();
   }
+
+  /// Kliknięcie kategorii: z rodzajami — rozwija/zwija i ustawia ją jako
+  /// wybraną; bez rodzajów — wybiera od razu.
+  void _tapCategory(ActivityCategory c) {
+    if (c.types.isEmpty) {
+      setState(() {
+        _categoryId = c.id;
+        _typeIds = {};
+      });
+      _apply();
+      return;
+    }
+    setState(() {
+      if (_categoryId != c.id) {
+        _categoryId = c.id;
+        _typeIds = {};
+      }
+      _expandedId = _expandedId == c.id ? null : c.id;
+    });
+  }
+
+  void _toggleType(ActivityCategory c, ActivityType t) => setState(() {
+    if (_categoryId != c.id) {
+      _categoryId = c.id;
+      _typeIds = {};
+    }
+    if (!_typeIds.remove(t.id)) _typeIds.add(t.id);
+  });
+
+  void _wholeCategory(ActivityCategory c) => setState(() {
+    _categoryId = c.id;
+    _typeIds = {};
+  });
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final catalog = ref.watch(activityCatalogProvider);
-    final filters = ref.watch(searchFiltersProvider);
     final hasQuery = _query.text.trim().isNotEmpty;
 
     return Column(
@@ -68,7 +118,6 @@ class _ActivityPickerSheetState extends ConsumerState<ActivityPickerSheet> {
           padding: const EdgeInsets.symmetric(horizontal: 16),
           child: TextField(
             controller: _query,
-            autofocus: true,
             textInputAction: TextInputAction.search,
             decoration: InputDecoration(
               hintText: 'Szukaj, np. joga, salsa, boks',
@@ -89,58 +138,184 @@ class _ActivityPickerSheetState extends ConsumerState<ActivityPickerSheet> {
             loading: () => const Center(child: CircularProgressIndicator()),
             error: (_, _) =>
                 const SizedBox.shrink(), // provider zwraca [] przy błędzie
-            data: (all) {
-              final r = searchActivities(all, _query.text);
-              if (r.isEmpty) {
-                return const Padding(
-                  padding: EdgeInsets.all(24),
-                  child: Text(
-                    'Nie znaleziono takiej aktywności.\n'
-                    'Spróbuj innej nazwy albo wybierz kategorię.',
-                    textAlign: TextAlign.center,
-                  ),
-                );
-              }
-              return ListView(
-                keyboardDismissBehavior:
-                    ScrollViewKeyboardDismissBehavior.onDrag,
-                children: [
-                  if (!hasQuery)
-                    ListTile(
-                      leading: const Icon(Icons.apps),
-                      title: const Text('Wszystkie aktywności'),
-                      selected: filters.categoryId == null,
-                      onTap: () => _select(),
-                    ),
-                  if (hasQuery && r.categories.isNotEmpty)
-                    const _SectionHeader('Kategorie'),
-                  for (final c in r.categories)
-                    ListTile(
-                      leading: Icon(categoryIcon(c.slug)),
-                      title: Text(c.name),
-                      subtitle: Text(_typesLabel(c.types.length)),
-                      selected:
-                          filters.categoryId == c.id &&
-                          filters.activityTypeId == null,
-                      onTap: () => _select(categoryId: c.id),
-                    ),
-                  if (r.types.isNotEmpty) const _SectionHeader('Rodzaje zajęć'),
-                  for (final (c, t) in r.types)
-                    ListTile(
-                      leading: Icon(categoryIcon(c.slug)),
-                      title: Text(t.name),
-                      subtitle: Text(c.name),
-                      selected: filters.activityTypeId == t.id,
-                      onTap: () => _select(categoryId: c.id, typeId: t.id),
-                    ),
-                ],
-              );
-            },
+            data: (all) => _list(all, hasQuery),
           ),
+        ),
+        _ApplyBar(
+          label: _applyLabel(catalog.value ?? const []),
+          onApply: _apply,
         ),
       ],
     );
   }
+
+  Widget _list(List<ActivityCategory> all, bool hasQuery) {
+    final r = searchActivities(all, _query.text);
+    if (r.isEmpty) {
+      return const Padding(
+        padding: EdgeInsets.all(24),
+        child: Text(
+          'Nie znaleziono takiej aktywności.\n'
+          'Spróbuj innej nazwy albo wybierz kategorię.',
+          textAlign: TextAlign.center,
+        ),
+      );
+    }
+    return ListView(
+      keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+      children: [
+        if (!hasQuery)
+          ListTile(
+            leading: const Icon(Icons.apps),
+            title: const Text('Wszystkie aktywności'),
+            selected: _categoryId == null,
+            onTap: () {
+              setState(() {
+                _categoryId = null;
+                _typeIds = {};
+              });
+              _apply();
+            },
+          ),
+        if (hasQuery && r.categories.isNotEmpty)
+          const _SectionHeader('Kategorie'),
+        for (final c in r.categories) ...[
+          _CategoryTile(
+            category: c,
+            selected: _categoryId == c.id,
+            selectedCount: _categoryId == c.id ? _typeIds.length : 0,
+            expanded: _expandedId == c.id && c.types.isNotEmpty,
+            onTap: () => _tapCategory(c),
+          ),
+          if (_expandedId == c.id && c.types.isNotEmpty) ...[
+            _TypeCheckbox(
+              label: 'Wszystkie: ${c.name.toLowerCase()}',
+              value: _categoryId == c.id && _typeIds.isEmpty,
+              onChanged: () => _wholeCategory(c),
+            ),
+            for (final t in c.types)
+              _TypeCheckbox(
+                label: t.name,
+                value: _categoryId == c.id && _typeIds.contains(t.id),
+                onChanged: () => _toggleType(c, t),
+              ),
+            const Divider(height: 1),
+          ],
+        ],
+        if (r.types.isNotEmpty) const _SectionHeader('Rodzaje zajęć'),
+        for (final (c, t) in r.types)
+          _TypeCheckbox(
+            label: t.name,
+            subtitle: c.name,
+            icon: categoryIcon(c.slug),
+            value: _categoryId == c.id && _typeIds.contains(t.id),
+            onChanged: () => _toggleType(c, t),
+          ),
+      ],
+    );
+  }
+
+  /// Opis wyboru na przycisku, np. „Fitness · 3 rodzaje”.
+  String _applyLabel(List<ActivityCategory> all) {
+    final c = all.where((c) => c.id == _categoryId).firstOrNull;
+    if (c == null) return 'Pokaż wyniki: wszystkie aktywności';
+    if (_typeIds.isEmpty) return 'Pokaż wyniki: ${c.name}';
+    if (_typeIds.length == 1) {
+      final t = c.types.where((t) => _typeIds.contains(t.id)).firstOrNull;
+      if (t != null) return 'Pokaż wyniki: ${t.name}';
+    }
+    return 'Pokaż wyniki: ${c.name} · ${typesCountLabel(_typeIds.length)}';
+  }
+}
+
+class _CategoryTile extends StatelessWidget {
+  const _CategoryTile({
+    required this.category,
+    required this.selected,
+    required this.selectedCount,
+    required this.expanded,
+    required this.onTap,
+  });
+
+  final ActivityCategory category;
+  final bool selected;
+  final int selectedCount;
+  final bool expanded;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = category;
+    final n = c.types.length;
+    return ListTile(
+      leading: Icon(categoryIcon(c.slug)),
+      title: Text(c.name),
+      subtitle: n == 0
+          ? null
+          : Text(
+              selectedCount > 0
+                  ? 'Wybrano $selectedCount z $n'
+                  : typesCountLabel(n),
+            ),
+      selected: selected,
+      trailing: n == 0
+          ? null
+          : AnimatedRotation(
+              turns: expanded ? 0.5 : 0,
+              duration: const Duration(milliseconds: 200),
+              child: const Icon(Icons.expand_more),
+            ),
+      onTap: onTap,
+    );
+  }
+}
+
+/// Rodzaj do zaznaczenia (wcięty pod kategorią albo w wynikach wyszukiwania).
+class _TypeCheckbox extends StatelessWidget {
+  const _TypeCheckbox({
+    required this.label,
+    required this.value,
+    required this.onChanged,
+    this.subtitle,
+    this.icon,
+  });
+
+  final String label;
+  final bool value;
+  final VoidCallback onChanged;
+  final String? subtitle;
+  final IconData? icon;
+
+  @override
+  Widget build(BuildContext context) => CheckboxListTile(
+    value: value,
+    onChanged: (_) => onChanged(),
+    controlAffinity: ListTileControlAffinity.leading,
+    contentPadding: EdgeInsets.only(left: icon == null ? 32 : 16, right: 16),
+    dense: subtitle == null,
+    title: Text(label),
+    subtitle: subtitle == null ? null : Text(subtitle!),
+    secondary: icon == null ? null : Icon(icon),
+  );
+}
+
+class _ApplyBar extends StatelessWidget {
+  const _ApplyBar({required this.label, required this.onApply});
+
+  final String label;
+  final VoidCallback onApply;
+
+  @override
+  Widget build(BuildContext context) => SafeArea(
+    top: false,
+    child: Padding(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+      child: FilledButton(
+        onPressed: onApply,
+        child: Text(label, overflow: TextOverflow.ellipsis),
+      ),
+    ),
+  );
 }
 
 class _SectionHeader extends StatelessWidget {
@@ -160,14 +335,4 @@ class _SectionHeader extends StatelessWidget {
       ),
     );
   }
-}
-
-/// „1 rodzaj”, „3 rodzaje”, „5 rodzajów”, „22 rodzaje”.
-String _typesLabel(int n) {
-  final mod10 = n % 10, mod100 = n % 100;
-  if (n == 1) return '1 rodzaj';
-  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) {
-    return '$n rodzaje';
-  }
-  return '$n rodzajów';
 }
