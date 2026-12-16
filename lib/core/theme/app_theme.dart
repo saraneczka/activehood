@@ -4,6 +4,16 @@ import 'package:flutter/material.dart';
 abstract final class AppTheme {
   static const _seed = Colors.teal;
 
+  /// Największe skalowanie tekstu, jakie aplikacja przyjmuje z ustawień.
+  static const maxTextScale = 2.0;
+
+  /// Od tej skali układy przechodzą na wersję „pionową” (np. pasek filtrów
+  /// w dwóch rzędach, odległość pod adresem).
+  static const largeTextScale = 1.35;
+
+  static bool isLargeText(BuildContext context) =>
+      MediaQuery.textScalerOf(context).scale(10) / 10 >= largeTextScale;
+
   static ThemeData get light => _build(Brightness.light);
   static ThemeData get dark => _build(Brightness.dark);
 

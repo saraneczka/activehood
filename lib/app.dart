@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'core/router/app_router.dart';
 import 'core/theme/app_theme.dart';
@@ -14,6 +15,17 @@ class ActivehoodApp extends StatelessWidget {
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
       routerConfig: appRouter,
+      // Wbudowane teksty Fluttera (menu kopiuj/wklej, podpowiedzi,
+      // VoiceOver) po polsku.
+      locale: const Locale('pl'),
+      supportedLocales: const [Locale('pl')],
+      localizationsDelegates: GlobalMaterialLocalizations.delegates,
+      // Duży tekst z ustawień iOS — do 2×; większy rozsypuje układ
+      // (rozmiary dostępności sięgają ok. 3×).
+      builder: (context, child) => MediaQuery.withClampedTextScaling(
+        maxScaleFactor: AppTheme.maxTextScale,
+        child: child!,
+      ),
     );
   }
 }

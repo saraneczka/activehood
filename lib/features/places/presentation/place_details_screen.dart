@@ -12,6 +12,7 @@ import '../../search/domain/class_result.dart' show formatLabels, levelLabels;
 import '../application/places_providers.dart';
 import '../domain/place_details.dart';
 import '../domain/place_result.dart';
+import 'osm_attribution.dart';
 
 /// Karta obiektu: dane, kontakt, mała mapa i pełna oferta zajęć.
 ///
@@ -175,12 +176,7 @@ class _MiniMap extends StatelessWidget {
               ),
             ],
           ),
-          SimpleAttributionWidget(
-            source: const Text('OpenStreetMap contributors'),
-            onTap: () => openExternal(
-              Uri.parse('https://www.openstreetmap.org/copyright'),
-            ),
-          ),
+          const OsmAttribution(),
         ],
       ),
     );

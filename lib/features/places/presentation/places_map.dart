@@ -9,11 +9,11 @@ import 'package:latlong2/latlong.dart';
 import '../../../core/errors/user_error.dart';
 import '../../../core/text/plural_pl.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/utils/external_links.dart';
 import '../../location/domain/user_location.dart';
 import '../../search/application/search_providers.dart';
 import '../application/places_providers.dart';
 import '../domain/place_result.dart';
+import 'osm_attribution.dart';
 import 'place_sheet.dart';
 
 /// Mapa obiektów w promieniu wokół wybranej lokalizacji.
@@ -96,12 +96,7 @@ class PlacesMap extends ConsumerWidget {
                 for (final p in withClasses) _pinMarker(context, p, scheme),
               ],
             ),
-            SimpleAttributionWidget(
-              source: const Text('OpenStreetMap contributors'),
-              onTap: () => openExternal(
-                Uri.parse('https://www.openstreetmap.org/copyright'),
-              ),
-            ),
+            const OsmAttribution(),
           ],
         ),
         Positioned(

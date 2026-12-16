@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/text/plural_pl.dart';
+import '../../../../core/theme/app_theme.dart';
 import '../../application/search_providers.dart';
 import '../../domain/class_result.dart';
 import 'activity_picker_sheet.dart';
@@ -19,6 +20,12 @@ class SearchFiltersBar extends ConsumerWidget {
         .where((c) => c.id == filters.categoryId)
         .firstOrNull;
 
+    final activityField = _ActivityField(
+      category: selectedCategory,
+      typeIds: filters.activityTypeIds,
+    );
+    final filtersButton = _FiltersButton(count: filters.sheetFiltersCount);
+
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 8),
       child: Column(
@@ -26,18 +33,23 @@ class SearchFiltersBar extends ConsumerWidget {
         children: [
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Row(
-              children: [
-                Expanded(
-                  child: _ActivityField(
-                    category: selectedCategory,
-                    typeIds: filters.activityTypeIds,
+            // Duży tekst: pole i przycisk jeden pod drugim, na całą szerokość.
+            child: AppTheme.isLargeText(context)
+                ? Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      activityField,
+                      const SizedBox(height: 8),
+                      filtersButton,
+                    ],
+                  )
+                : Row(
+                    children: [
+                      Expanded(child: activityField),
+                      const SizedBox(width: 12),
+                      filtersButton,
+                    ],
                   ),
-                ),
-                const SizedBox(width: 12),
-                _FiltersButton(count: filters.sheetFiltersCount),
-              ],
-            ),
           ),
         ],
       ),
@@ -66,7 +78,10 @@ class _FiltersButton extends StatelessWidget {
           );
     return Semantics(
       hint: count == 0 ? null : 'Zmienione filtry: $count',
-      child: SizedBox(height: 48, child: button),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 48),
+        child: button,
+      ),
     );
   }
 }

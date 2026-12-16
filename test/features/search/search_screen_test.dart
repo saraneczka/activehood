@@ -225,6 +225,8 @@ Future<void> _applySheet(
 }
 
 void main() {
+  layoutTests();
+
   testWidgets('bez zgody i bez zapisu: nie pyta o GPS, prosi o wybór', (
     tester,
   ) async {
@@ -576,4 +578,69 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.textContaining('Nie znaleziono'), findsOneWidget);
   });
+}
+
+/// Układ na małym iPhonie (SE, 375×667 pkt) przy zwykłym i dużym tekście:
+/// każde przepełnienie (RenderFlex overflowed) kończy test błędem.
+void layoutTests() {
+  for (final scale in [1.0, 2.0]) {
+    testWidgets('iPhone SE, tekst ×$scale: ekrany bez przepełnień', (
+      tester,
+    ) async {
+      tester.view.physicalSize = const Size(750, 1334);
+      tester.view.devicePixelRatio = 2;
+      tester.platformDispatcher.textScaleFactorTestValue = scale;
+      addTearDown(tester.view.reset);
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      // Czcionka testowa (każdy znak = kwadrat) jest dużo szersza od
+      // prawdziwej, więc jednowierszowy podpis OSM z flutter_map zawsze
+      // się w niej przepełnia — pomijamy tylko ten przypadek.
+      final onError = FlutterError.onError;
+      FlutterError.onError = (details) {
+        if (details.toString().contains('attribution_layer')) return;
+        onError?.call(details);
+      };
+      addTearDown(() => FlutterError.onError = onError);
+
+      await _pump(tester, results: [_pool, _studio], saved: _bytom);
+      expect(find.text('Studio Om'), findsOneWidget);
+      if (scale > 1) {
+        // odległość w podtytule, nie w osobnej kolumnie
+        expect(find.textContaining('820 m'), findsOneWidget);
+      }
+
+      await tester.tap(find.text('Filtry'));
+      await tester.pumpAndSettle();
+      await tester.scrollUntilVisible(
+        find.text('Pokaż wyniki'),
+        200,
+        scrollable: find.byType(Scrollable).last,
+      );
+      await tester.tap(find.text('Pokaż wyniki'));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Aktywność'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Taniec'));
+      await tester.pumpAndSettle();
+      final zumba = find.widgetWithText(CheckboxListTile, 'Zumba');
+      await tester.scrollUntilVisible(
+        zumba,
+        200,
+        scrollable: find.byType(Scrollable).last,
+      );
+      await tester.tap(zumba);
+      await tester.tap(find.textContaining('Pokaż wyniki'));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Studio Om'));
+      await tester.pumpAndSettle();
+      await tester.scrollUntilVisible(
+        find.text('Joga poranna'),
+        200,
+        scrollable: find.byType(Scrollable).last,
+      );
+      expect(find.text('Joga poranna'), findsOneWidget);
+    });
+  }
 }

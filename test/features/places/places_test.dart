@@ -31,7 +31,7 @@ void main() {
     });
     expect(p.hasClasses, isFalse);
     expect(p.fullAddress, 'Wolna 1, Bytom');
-    expect(p.distanceLabel, '1.5 km');
+    expect(p.distanceLabel, '1,5 km');
     expect(p.categories, isEmpty);
   });
 

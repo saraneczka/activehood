@@ -20,6 +20,6 @@ void main() {
       'distance_m': 1530.4,
     });
     expect(c.title, 'Joga poranna');
-    expect(c.distanceLabel, '1.5 km');
+    expect(c.distanceLabel, '1,5 km');
   });
 }
