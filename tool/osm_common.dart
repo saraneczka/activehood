@@ -210,6 +210,8 @@ const _sportToCategory = <String, String>{
 final _nameRules = <(RegExp, List<String>)>[
   (RegExp(r'\b(basen|plywal|aquapark|aqua ?park|park wodny|wodny park|aqua\b)'), ['woda']),
   (RegExp(r'\b(fitness|fit ?club|silowni|gym|zdrofit|cityfit|calypso|my fitness place|xtreme fitness)'), ['silownia', 'fitness']),
+  // sieci i nazwy bez słowa „fitness” (FitFabric, Fabryka Formy, Evergym)
+  (RegExp(r'\b(fit ?fabric|fabryka formy|[a-z]+gym\b)'), ['silownia', 'fitness']),
   (RegExp(r'\b(crossfit|cross ?training|kalisteni)'), ['silownia']),
   (RegExp(r"\b(ems\b|studio ems)"), ["fitness"]),
   (RegExp(r'\b(tan(ca|iec|ce|cow|czy|czyc)|dance|balet|pole ?dance|zumb|salsa|bachat)'), ['taniec']),
