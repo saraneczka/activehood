@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'core/router/app_router.dart';
@@ -12,8 +13,9 @@ class ActivehoodApp extends StatelessWidget {
     return MaterialApp.router(
       title: 'Activehood',
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.light,
-      darkTheme: AppTheme.dark,
+      // Zawsze ciemny motyw „Nocna zieleń”, niezależnie od ustawień iOS.
+      theme: AppTheme.dark,
+      themeMode: ThemeMode.dark,
       routerConfig: appRouter,
       // Wbudowane teksty Fluttera (menu kopiuj/wklej, podpowiedzi,
       // VoiceOver) po polsku.
@@ -22,9 +24,12 @@ class ActivehoodApp extends StatelessWidget {
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       // Duży tekst z ustawień iOS — do 2×; większy rozsypuje układ
       // (rozmiary dostępności sięgają ok. 3×).
-      builder: (context, child) => MediaQuery.withClampedTextScaling(
-        maxScaleFactor: AppTheme.maxTextScale,
-        child: child!,
+      builder: (context, child) => AnnotatedRegion<SystemUiOverlayStyle>(
+        value: SystemUiOverlayStyle.light,
+        child: MediaQuery.withClampedTextScaling(
+          maxScaleFactor: AppTheme.maxTextScale,
+          child: child!,
+        ),
       ),
     );
   }

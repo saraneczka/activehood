@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/theme/app_theme.dart';
 import '../application/location_providers.dart';
 import '../data/location_service.dart';
 import '../domain/user_location.dart';
@@ -78,7 +79,7 @@ class _LocationPickerSheetState extends ConsumerState<LocationPickerSheet> {
       children: [
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-          child: Text('Gdzie szukać zajęć?', style: theme.textTheme.titleLarge),
+          child: Text('Gdzie szukać zajęć?', style: AppTheme.serifStyle(28)),
         ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16),

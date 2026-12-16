@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/text/plural_pl.dart';
+import '../../../../core/theme/app_theme.dart';
+import '../../../../core/widgets/brand.dart';
 import '../../application/search_providers.dart';
 import '../../domain/class_result.dart';
 import 'category_icons.dart';
@@ -104,7 +106,6 @@ class _ActivityPickerSheetState extends ConsumerState<ActivityPickerSheet> {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     final catalog = ref.watch(activityCatalogProvider);
     final hasQuery = _query.text.trim().isNotEmpty;
 
@@ -113,7 +114,7 @@ class _ActivityPickerSheetState extends ConsumerState<ActivityPickerSheet> {
       children: [
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-          child: Text('Jaka aktywność?', style: theme.textTheme.titleLarge),
+          child: Text('Jaka aktywność?', style: AppTheme.serifStyle(28)),
         ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -167,7 +168,7 @@ class _ActivityPickerSheetState extends ConsumerState<ActivityPickerSheet> {
       children: [
         if (!hasQuery)
           ListTile(
-            leading: const Icon(Icons.apps),
+            leading: const IconTile(Icons.apps, size: 40),
             title: const Text('Wszystkie aktywności'),
             selected: _categoryId == null,
             onTap: () {
@@ -249,7 +250,7 @@ class _CategoryTile extends StatelessWidget {
     final c = category;
     final n = c.types.length;
     return ListTile(
-      leading: Icon(categoryIcon(c.slug)),
+      leading: IconTile(categoryIcon(c.slug), size: 40),
       title: Text(c.name),
       subtitle: n == 0
           ? null
@@ -292,7 +293,7 @@ class _TypeCheckbox extends StatelessWidget {
     value: value,
     onChanged: (_) => onChanged(),
     controlAffinity: ListTileControlAffinity.leading,
-    contentPadding: EdgeInsets.only(left: icon == null ? 32 : 16, right: 16),
+    contentPadding: EdgeInsets.only(left: icon == null ? 68 : 16, right: 16),
     dense: subtitle == null,
     title: Text(label),
     subtitle: subtitle == null ? null : Text(subtitle!),

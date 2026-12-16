@@ -13,6 +13,7 @@ import 'package:activehood/features/places/domain/place_details.dart';
 import 'package:activehood/features/places/domain/place_result.dart';
 import 'package:activehood/features/search/data/classes_repository.dart';
 import 'package:activehood/features/search/domain/class_result.dart';
+import 'package:activehood/features/search/presentation/widgets/search_filters_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -305,7 +306,7 @@ Future<void> _applySheet(
   WidgetTester tester, {
   required List<String> chips,
 }) async {
-  await tester.tap(find.textContaining('Filtry'));
+  await tester.tap(find.byType(FiltersButton));
   await tester.pumpAndSettle();
   for (final label in chips) {
     await tester.tap(find.widgetWithText(ChoiceChip, label));
@@ -355,7 +356,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(d.repo.detailsCalls, ['Studio Om']);
-    expect(find.text('Oferta · 1 zajęcia'), findsOneWidget);
+    expect(find.text('Zajęcia tutaj'), findsOneWidget);
+    expect(find.text('1 zajęcia'), findsOneWidget);
     expect(find.text('Joga poranna'), findsOneWidget);
     expect(find.text('40 zł'), findsOneWidget);
     expect(find.text('pon/śr 8:00'), findsOneWidget);
@@ -433,7 +435,7 @@ void main() {
     tester,
   ) async {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
-    await tester.tap(find.text('Filtry'));
+    await tester.tap(find.byTooltip('Filtry'));
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ChoiceChip, 'Początkujący'));
     await tester.tap(find.widgetWithText(ChoiceChip, 'do 10 km'));
@@ -445,30 +447,30 @@ void main() {
     expect(d.repo.calls, hasLength(2)); // jedno zapytanie na obie zmiany
     expect(d.repo.calls.last['level'], 'beginner');
     expect(d.repo.calls.last['radiusM'], 10000);
-    expect(find.text('Filtry · 2'), findsOneWidget);
+    expect(find.byTooltip('Filtry · 2'), findsOneWidget);
 
     // „Wyczyść” w arkuszu przywraca domyślne
-    await tester.tap(find.text('Filtry · 2'));
+    await tester.tap(find.byTooltip('Filtry · 2'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Wyczyść'));
     await tester.tap(find.text('Pokaż wyniki'));
     await tester.pumpAndSettle();
     expect(d.repo.calls.last['level'], isNull);
     expect(d.repo.calls.last['radiusM'], 5000);
-    expect(find.text('Filtry'), findsOneWidget);
+    expect(find.byTooltip('Filtry'), findsOneWidget);
   });
 
   testWidgets('zamknięcie arkusza bez „Pokaż wyniki” nic nie zmienia', (
     tester,
   ) async {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
-    await tester.tap(find.text('Filtry'));
+    await tester.tap(find.byTooltip('Filtry'));
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ChoiceChip, 'Grupowe'));
     await tester.tapAt(const Offset(10, 10)); // tło nad arkuszem
     await tester.pumpAndSettle();
     expect(d.repo.calls, hasLength(1));
-    expect(find.text('Filtry'), findsOneWidget);
+    expect(find.byTooltip('Filtry'), findsOneWidget);
   });
 
   testWidgets('zgoda udzielona wcześniej: używa GPS bez pytania', (
@@ -537,7 +539,7 @@ void main() {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
     expect(find.byType(FilterChip), findsNothing);
 
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
     expect(find.text('Jaka aktywność?'), findsOneWidget);
     expect(find.text('2 rodzaje'), findsOneWidget); // Taniec, zwinięty
@@ -569,7 +571,7 @@ void main() {
     tester,
   ) async {
     await _pump(tester, results: [_pool, _studio], saved: _bytom);
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Taniec'));
     await tester.pumpAndSettle();
@@ -590,7 +592,7 @@ void main() {
 
   testWidgets('rodzaj z innej kategorii zaczyna wybór od nowa', (tester) async {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Taniec'));
     await tester.pumpAndSettle();
@@ -610,14 +612,14 @@ void main() {
     tester,
   ) async {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Inne'));
     await tester.pumpAndSettle();
     expect(find.text('Jaka aktywność?'), findsNothing);
     expect(d.repo.calls.last['categoryId'], 7);
 
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Wszystkie aktywności'));
     await tester.pumpAndSettle();
@@ -628,7 +630,7 @@ void main() {
     tester,
   ) async {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Taniec'));
     await tester.pumpAndSettle();
@@ -636,14 +638,14 @@ void main() {
     await tester.tapAt(const Offset(10, 10)); // tło nad arkuszem
     await tester.pumpAndSettle();
     expect(d.repo.calls, hasLength(1));
-    expect(find.text('Wszystkie'), findsOneWidget);
+    expect(find.text(ActivitySearchField.placeholder), findsOneWidget);
   });
 
   testWidgets('wpisanie rodzaju bez polskich znaków i zaznaczenie go', (
     tester,
   ) async {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
 
     await tester.enterText(find.byType(TextField), 'bach');
@@ -663,7 +665,7 @@ void main() {
 
   testWidgets('brak wyników w wyszukiwarce aktywności', (tester) async {
     await _pump(tester, saved: _bytom);
-    await tester.tap(find.text('Aktywność'));
+    await tester.tap(find.byKey(const ValueKey('activity-field')));
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField), 'curling');
     await tester.pumpAndSettle();
@@ -683,16 +685,6 @@ void layoutTests() {
       tester.platformDispatcher.textScaleFactorTestValue = scale;
       addTearDown(tester.view.reset);
       addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-      // Czcionka testowa (każdy znak = kwadrat) jest dużo szersza od
-      // prawdziwej, więc jednowierszowy podpis OSM z flutter_map zawsze
-      // się w niej przepełnia — pomijamy tylko ten przypadek.
-      final onError = FlutterError.onError;
-      FlutterError.onError = (details) {
-        if (details.toString().contains('attribution_layer')) return;
-        onError?.call(details);
-      };
-      addTearDown(() => FlutterError.onError = onError);
-
       await _pump(tester, results: [_pool, _studio], saved: _bytom);
       expect(find.text('Studio Om'), findsOneWidget);
       if (scale > 1) {
@@ -700,7 +692,7 @@ void layoutTests() {
         expect(find.textContaining('820 m'), findsOneWidget);
       }
 
-      await tester.tap(find.text('Filtry'));
+      await tester.tap(find.byTooltip('Filtry'));
       await tester.pumpAndSettle();
       await tester.scrollUntilVisible(
         find.text('Pokaż wyniki'),
@@ -710,7 +702,7 @@ void layoutTests() {
       await tester.tap(find.text('Pokaż wyniki'));
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('Aktywność'));
+      await tester.tap(find.byKey(const ValueKey('activity-field')));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Taniec'));
       await tester.pumpAndSettle();

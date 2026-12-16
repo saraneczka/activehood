@@ -3,100 +3,40 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/text/plural_pl.dart';
 import '../../../../core/theme/app_theme.dart';
+import '../../../../core/widgets/brand.dart';
 import '../../application/search_providers.dart';
 import '../../domain/class_result.dart';
 import 'activity_picker_sheet.dart';
 import 'category_icons.dart';
 import 'filters_sheet.dart';
 
-class SearchFiltersBar extends ConsumerWidget {
-  const SearchFiltersBar({super.key});
+/// Okrągły przycisk „Filtry” (odległość, poziom, forma) z liczbą zmian.
+class FiltersButton extends ConsumerWidget {
+  const FiltersButton({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final filters = ref.watch(searchFiltersProvider);
-    final catalog = ref.watch(activityCatalogProvider).value ?? const [];
-    final selectedCategory = catalog
-        .where((c) => c.id == filters.categoryId)
-        .firstOrNull;
-
-    final activityField = _ActivityField(
-      category: selectedCategory,
-      typeIds: filters.activityTypeIds,
+    final count = ref.watch(
+      searchFiltersProvider.select((f) => f.sheetFiltersCount),
     );
-    final filtersButton = _FiltersButton(count: filters.sheetFiltersCount);
-
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 8),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            // Duży tekst: pole i przycisk jeden pod drugim, na całą szerokość.
-            child: AppTheme.isLargeText(context)
-                ? Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      activityField,
-                      const SizedBox(height: 8),
-                      filtersButton,
-                    ],
-                  )
-                : Row(
-                    children: [
-                      Expanded(child: activityField),
-                      const SizedBox(width: 12),
-                      filtersButton,
-                    ],
-                  ),
-          ),
-        ],
-      ),
+    return GlassIconButton(
+      icon: Icons.tune,
+      tooltip: count == 0 ? 'Filtry' : 'Filtry · $count',
+      badge: count,
+      onPressed: () => showFiltersSheet(context),
     );
   }
 }
 
-/// Przycisk „Filtry” z liczbą zmienionych filtrów (poziom, forma, promień).
-class _FiltersButton extends StatelessWidget {
-  const _FiltersButton({required this.count});
+/// Jasne pole „Aktywność” — otwiera wyszukiwarkę kategorii i rodzajów.
+class ActivitySearchField extends ConsumerWidget {
+  const ActivitySearchField({super.key});
 
-  final int count;
+  static const placeholder = 'Szukaj aktywności';
 
-  @override
-  Widget build(BuildContext context) {
-    final button = count == 0
-        ? OutlinedButton.icon(
-            onPressed: () => showFiltersSheet(context),
-            icon: const Icon(Icons.tune),
-            label: const Text('Filtry'),
-          )
-        : FilledButton.tonalIcon(
-            onPressed: () => showFiltersSheet(context),
-            icon: const Icon(Icons.tune),
-            label: Text('Filtry · $count'),
-          );
-    return Semantics(
-      hint: count == 0 ? null : 'Zmienione filtry: $count',
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(minHeight: 48),
-        child: button,
-      ),
-    );
-  }
-}
-
-/// Pole „Aktywność” — otwiera wyszukiwarkę kategorii i rodzajów.
-class _ActivityField extends StatelessWidget {
-  const _ActivityField({required this.category, required this.typeIds});
-
-  final ActivityCategory? category;
-  final Set<int> typeIds;
-
-  /// „Wszystkie”, „Fitness”, „Zumba” albo „Fitness · 3 rodzaje”.
-  String get _label {
-    final c = category;
-    if (c == null) return 'Wszystkie';
+  /// `null` (nic nie wybrano), „Fitness”, „Zumba” albo „Fitness · 3 rodzaje”.
+  static String? label(ActivityCategory? c, Set<int> typeIds) {
+    if (c == null) return null;
     if (typeIds.isEmpty) return c.name;
     if (typeIds.length == 1) {
       final t = c.types.where((t) => typeIds.contains(t.id)).firstOrNull;
@@ -106,35 +46,81 @@ class _ActivityField extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final c = category;
-    return InkWell(
-      onTap: () => showActivityPicker(context),
-      borderRadius: BorderRadius.circular(4),
-      child: InputDecorator(
-        decoration: const InputDecoration(
-          labelText: 'Aktywność',
-          suffixIcon: Icon(Icons.search),
-        ),
-        child: Row(
-          children: [
-            if (c != null) ...[
-              Icon(
-                categoryIcon(c.slug),
-                size: 20,
-                color: theme.colorScheme.primary,
-              ),
-              const SizedBox(width: 8),
-            ],
-            Flexible(
-              child: Text(
-                _label,
-                overflow: TextOverflow.ellipsis,
-                style: theme.textTheme.bodyLarge,
-              ),
+  Widget build(BuildContext context, WidgetRef ref) {
+    final filters = ref.watch(searchFiltersProvider);
+    final catalog = ref.watch(activityCatalogProvider).value ?? const [];
+    final category = catalog
+        .where((c) => c.id == filters.categoryId)
+        .firstOrNull;
+    final text = label(category, filters.activityTypeIds);
+
+    return Semantics(
+      button: true,
+      label: 'Aktywność',
+      value: text ?? 'wszystkie',
+      excludeSemantics: true,
+      child: Container(
+        constraints: const BoxConstraints(minHeight: 52),
+        decoration: BoxDecoration(
+          color: AppColors.field,
+          borderRadius: BorderRadius.circular(16),
+          boxShadow: const [
+            BoxShadow(
+              color: Color(0x61000000),
+              blurRadius: 28,
+              offset: Offset(0, 12),
+            ),
+            BoxShadow(
+              color: Color(0x40000000),
+              blurRadius: 6,
+              offset: Offset(0, 2),
             ),
           ],
+        ),
+        child: Material(
+          type: MaterialType.transparency,
+          borderRadius: BorderRadius.circular(16),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            key: const ValueKey('activity-field'),
+            onTap: () => showActivityPicker(context),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              child: Row(
+                children: [
+                  Icon(
+                    category == null
+                        ? Icons.search
+                        : categoryIcon(category.slug),
+                    size: 21,
+                    color: AppColors.onField,
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Text(
+                      text ?? placeholder,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: text == null
+                            ? FontWeight.w500
+                            : FontWeight.w600,
+                        color: text == null
+                            ? AppColors.onField.withValues(alpha: 0.55)
+                            : AppColors.onField,
+                      ),
+                    ),
+                  ),
+                  if (text != null)
+                    const Icon(
+                      Icons.keyboard_arrow_down,
+                      size: 20,
+                      color: AppColors.onField,
+                    ),
+                ],
+              ),
+            ),
+          ),
         ),
       ),
     );

@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/router/app_router.dart';
 import '../../../core/text/plural_pl.dart';
+import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/info_tag.dart';
 import '../../../core/utils/external_links.dart';
 import '../../favorites/presentation/favorite_button.dart';
@@ -50,7 +51,7 @@ class _PlaceSheet extends StatelessWidget {
                 Expanded(
                   child: Text(
                     place.name.isEmpty ? 'Obiekt sportowy' : place.name,
-                    style: theme.textTheme.titleLarge,
+                    style: AppTheme.serifStyle(26),
                   ),
                 ),
                 FavoriteButton(place.placeId),
@@ -77,7 +78,7 @@ class _PlaceSheet extends StatelessWidget {
                 Icon(
                   place.hasClasses ? Icons.event_available : Icons.event_busy,
                   size: 20,
-                  color: place.hasClasses ? scheme.primary : scheme.outline,
+                  color: place.hasClasses ? AppColors.accent : AppColors.text2,
                 ),
                 const SizedBox(width: 8),
                 Expanded(

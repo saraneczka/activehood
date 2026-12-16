@@ -4,6 +4,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart' show AuthException;
 
 import '../../../core/errors/user_error.dart';
+import '../../../core/theme/app_theme.dart';
+import '../../../core/widgets/brand.dart';
 import '../../favorites/application/favorites_providers.dart';
 import '../application/auth_providers.dart';
 import '../data/auth_repository.dart';
@@ -14,9 +16,9 @@ class AccountScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final user = ref.watch(authUserProvider);
-    return Scaffold(
-      appBar: AppBar(title: const Text('Konto')),
-      body: switch (user) {
+    return TabPage(
+      title: 'Konto',
+      child: switch (user) {
         AsyncData(value: final u?) => _SignedIn(email: u.email ?? ''),
         AsyncData() || AsyncError() => const _SignInForm(),
         _ => const Center(child: CircularProgressIndicator()),
@@ -114,10 +116,21 @@ class _SignInFormState extends ConsumerState<_SignInForm> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return ListView(
-      padding: const EdgeInsets.all(24),
+      padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
       children: [
-        Text('Zaloguj się', style: theme.textTheme.headlineSmall),
-        const SizedBox(height: 8),
+        const Row(
+          children: [
+            IconTile(Icons.mark_email_read_outlined, size: 48),
+            SizedBox(width: 14),
+            Expanded(
+              child: Text(
+                'Zaloguj się',
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 14),
         Text(
           _codeSent
               ? 'Wysłaliśmy 6-cyfrowy kod na adres ${_email.text.trim()}. '
@@ -125,7 +138,10 @@ class _SignInFormState extends ConsumerState<_SignInForm> {
               : 'Bez hasła: wyślemy Ci kod na e-mail. Konto zakłada się '
                     'przy pierwszym logowaniu. Dzięki niemu ulubione są '
                     'na wszystkich Twoich urządzeniach.',
-          style: theme.textTheme.bodyMedium,
+          style: theme.textTheme.bodyMedium?.copyWith(
+            color: AppColors.text2,
+            height: 1.45,
+          ),
         ),
         const SizedBox(height: 24),
         if (!_codeSent) ...[
@@ -264,33 +280,69 @@ class _SignedInState extends ConsumerState<_SignedIn> {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
+    const subtitle = TextStyle(fontSize: 13, color: AppColors.text2);
     return ListView(
+      padding: const EdgeInsets.fromLTRB(12, 4, 12, 24),
       children: [
-        ListTile(
-          leading: const Icon(Icons.account_circle_outlined),
-          title: const Text('Zalogowano jako'),
-          subtitle: Text(widget.email),
+        BrandCard(
+          padding: const EdgeInsets.symmetric(vertical: 6),
+          child: Column(
+            children: [
+              ListTile(
+                leading: const IconTile(Icons.person_outline, size: 40),
+                title: const Text('Zalogowano jako', style: subtitle),
+                subtitle: Text(
+                  widget.email,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w600,
+                    color: AppColors.text,
+                  ),
+                ),
+              ),
+              const Divider(height: 1, indent: 72),
+              const ListTile(
+                leading: IconTile(Icons.sync, size: 40),
+                title: Text('Ulubione są zapisane na koncie'),
+                subtitle: Text(
+                  'Zobaczysz je po zalogowaniu na innym urządzeniu.',
+                  style: subtitle,
+                ),
+              ),
+            ],
+          ),
         ),
-        const ListTile(
-          leading: Icon(Icons.sync),
-          title: Text('Ulubione są zapisane na koncie'),
-          subtitle: Text('Zobaczysz je po zalogowaniu na innym urządzeniu.'),
+        const SizedBox(height: 16),
+        BrandCard(
+          padding: const EdgeInsets.symmetric(vertical: 6),
+          child: Column(
+            children: [
+              ListTile(
+                enabled: !_busy,
+                leading: const Icon(Icons.logout, color: AppColors.text2),
+                title: const Text('Wyloguj się'),
+                onTap: _signOut,
+              ),
+              const Divider(height: 1, indent: 56),
+              ListTile(
+                enabled: !_busy,
+                leading: const Icon(
+                  Icons.delete_outline,
+                  color: AppColors.error,
+                ),
+                title: const Text(
+                  'Usuń konto',
+                  style: TextStyle(color: AppColors.error),
+                ),
+                onTap: _deleteAccount,
+              ),
+            ],
+          ),
         ),
-        const Divider(),
-        ListTile(
-          enabled: !_busy,
-          leading: const Icon(Icons.logout),
-          title: const Text('Wyloguj się'),
-          onTap: _signOut,
-        ),
-        ListTile(
-          enabled: !_busy,
-          leading: Icon(Icons.delete_outline, color: scheme.error),
-          title: Text('Usuń konto', style: TextStyle(color: scheme.error)),
-          onTap: _deleteAccount,
-        ),
-        if (_busy) const LinearProgressIndicator(),
+        if (_busy) ...[
+          const SizedBox(height: 12),
+          const LinearProgressIndicator(),
+        ],
       ],
     );
   }

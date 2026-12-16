@@ -13,6 +13,7 @@ import '../../location/domain/user_location.dart';
 import '../../search/application/search_providers.dart';
 import '../application/places_providers.dart';
 import '../domain/place_result.dart';
+import 'map_tiles.dart';
 import 'osm_attribution.dart';
 import 'place_sheet.dart';
 
@@ -29,8 +30,6 @@ class PlacesMap extends ConsumerWidget {
     final places = results.value ?? const <PlaceResult>[];
     final center = LatLng(location.lat, location.lng);
     final radiusM = radiusKm * 1000.0;
-    final scheme = Theme.of(context).colorScheme;
-
     final withClasses = places.where((p) => p.hasClasses).toList();
     final withoutClasses = places.where((p) => !p.hasClasses).toList();
 
@@ -51,19 +50,15 @@ class PlacesMap extends ConsumerWidget {
             ),
           ),
           children: [
-            TileLayer(
-              urlTemplate: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-              userAgentPackageName: 'pl.activehood.app',
-              maxNativeZoom: 19,
-            ),
+            const DarkTileLayer(),
             CircleLayer(
               circles: [
                 CircleMarker(
                   point: center,
                   radius: radiusM,
                   useRadiusInMeter: true,
-                  color: scheme.primary.withValues(alpha: 0.06),
-                  borderColor: scheme.primary.withValues(alpha: 0.5),
+                  color: AppColors.accent.withValues(alpha: 0.05),
+                  borderColor: AppColors.accent.withValues(alpha: 0.55),
                   borderStrokeWidth: 1.5,
                 ),
               ],
@@ -91,9 +86,9 @@ class PlacesMap extends ConsumerWidget {
                     point: center,
                     width: 22,
                     height: 22,
-                    child: _UserDot(color: scheme.tertiary),
+                    child: const _UserDot(),
                   ),
-                for (final p in withClasses) _pinMarker(context, p, scheme),
+                for (final p in withClasses) _pinMarker(context, p),
               ],
             ),
             const OsmAttribution(),
@@ -104,7 +99,9 @@ class PlacesMap extends ConsumerWidget {
           left: 0,
           right: 0,
           child: results.isLoading
-              ? const LinearProgressIndicator()
+              ? const LinearProgressIndicator(
+                  backgroundColor: Colors.transparent,
+                )
               : const SizedBox.shrink(),
         ),
         Positioned(
@@ -133,22 +130,21 @@ class PlacesMap extends ConsumerWidget {
       ? 40
       : 46;
 
-  Marker _pinMarker(BuildContext context, PlaceResult p, ColorScheme s) =>
-      Marker(
-        point: LatLng(p.lat, p.lng),
-        width: 40,
-        height: 40,
-        alignment: Alignment.topCenter,
-        child: GestureDetector(
-          onTap: () => showPlaceSheet(context, p),
-          child: Icon(
-            Icons.location_on,
-            size: 40,
-            color: s.primary,
-            shadows: const [Shadow(blurRadius: 3, color: Colors.black38)],
-          ),
-        ),
-      );
+  Marker _pinMarker(BuildContext context, PlaceResult p) => Marker(
+    point: LatLng(p.lat, p.lng),
+    width: 40,
+    height: 40,
+    alignment: Alignment.topCenter,
+    child: GestureDetector(
+      onTap: () => showPlaceSheet(context, p),
+      child: Icon(
+        Icons.location_on,
+        size: 40,
+        color: AppColors.accent,
+        shadows: const [Shadow(blurRadius: 6, color: Colors.black54)],
+      ),
+    ),
+  );
 
   /// Obiekt bez zajęć: mała jasna kropka z większym obszarem dotyku.
   Marker _dotMarker(BuildContext context, PlaceResult p) => Marker(
@@ -174,22 +170,22 @@ class PlacesMap extends ConsumerWidget {
   }
 }
 
-/// Pojedynczy obiekt bez zajęć: nasycony środek, biała obwódka i cień —
-/// odcina się od szarych i zielonych kafelków, ale jest mniejszy niż
-/// pinezka obiektu z zajęciami.
+/// Pojedynczy obiekt bez zajęć: mała jasna kropka z ciemną obwódką —
+/// widoczna na ciemnych kafelkach, ale skromniejsza niż złota pinezka
+/// obiektu z zajęciami.
 class _PlaceDot extends StatelessWidget {
   const _PlaceDot();
 
   @override
   Widget build(BuildContext context) => Container(
-    width: 20,
-    height: 20,
+    width: 16,
+    height: 16,
     decoration: BoxDecoration(
-      color: _dotBorder(AppTheme.mapScheme),
+      color: AppColors.text3,
       shape: BoxShape.circle,
-      border: Border.all(color: Colors.white, width: 3),
+      border: Border.all(color: AppColors.background, width: 3),
       boxShadow: const [
-        BoxShadow(blurRadius: 4, offset: Offset(0, 1), color: Colors.black45),
+        BoxShadow(blurRadius: 4, offset: Offset(0, 1), color: Colors.black54),
       ],
     ),
   );
@@ -201,42 +197,32 @@ class _ClusterBubble extends StatelessWidget {
   final int count;
 
   @override
-  Widget build(BuildContext context) {
-    final s = AppTheme.mapScheme;
-    return Container(
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        color: _dotFill(s).withValues(alpha: 0.92),
-        shape: BoxShape.circle,
-        border: Border.all(color: _dotBorder(s), width: 2),
-        boxShadow: const [BoxShadow(blurRadius: 3, color: Colors.black26)],
-      ),
-      child: Text(
-        '$count',
-        style: Theme.of(context).textTheme.labelMedium
-            ?.copyWith(color: _dotBorder(s), fontWeight: FontWeight.w700),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => Container(
+    alignment: Alignment.center,
+    decoration: BoxDecoration(
+      color: AppColors.background.withValues(alpha: 0.88),
+      shape: BoxShape.circle,
+      border: Border.all(color: AppColors.text2, width: 1.5),
+      boxShadow: const [BoxShadow(blurRadius: 6, color: Colors.black45)],
+    ),
+    child: Text(
+      '$count',
+      style: Theme.of(context).textTheme.labelMedium
+          ?.copyWith(color: AppColors.text, fontWeight: FontWeight.w700),
+    ),
+  );
 }
 
-// Kafelki OSM są jasne także w trybie ciemnym, więc kolory kropek liczymy
-// z jasnej palety (AppTheme.mapScheme), a nie z bieżącego motywu.
-Color _dotFill(ColorScheme s) => Color.lerp(s.secondary, Colors.white, 0.75)!;
-Color _dotBorder(ColorScheme s) => Color.lerp(s.secondary, Colors.black, 0.15)!;
-
 class _UserDot extends StatelessWidget {
-  const _UserDot({required this.color});
-
-  final Color color;
+  const _UserDot();
 
   @override
   Widget build(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(
-      color: color,
+      color: const Color(0xFF7FB8FF),
       shape: BoxShape.circle,
       border: Border.all(color: Colors.white, width: 3),
-      boxShadow: const [BoxShadow(blurRadius: 4, color: Colors.black26)],
+      boxShadow: const [BoxShadow(blurRadius: 6, color: Colors.black45)],
     ),
   );
 }
@@ -255,10 +241,10 @@ class _Summary extends StatelessWidget {
         ? 'Brak obiektów w promieniu'
         : '$n ${pluralPl(n, 'obiekt', 'obiekty', 'obiektów')}'
               '${withClasses > 0 ? ' · $withClasses z zajęciami' : ''}';
-    return Card(
-      elevation: 2,
+    return DecoratedBox(
+      decoration: AppDecor.glass(dark: true),
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
         child: Text(text, style: Theme.of(context).textTheme.labelLarge),
       ),
     );
@@ -272,8 +258,8 @@ class _ErrorBanner extends StatelessWidget {
   final VoidCallback onRetry;
 
   @override
-  Widget build(BuildContext context) => Card(
-    elevation: 2,
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: AppDecor.glass(dark: true, radius: 16),
     child: Padding(
       padding: const EdgeInsets.only(left: 12),
       child: Row(

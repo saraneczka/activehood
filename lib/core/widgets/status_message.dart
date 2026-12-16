@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../theme/app_theme.dart';
+import 'brand.dart';
+
 /// Wyśrodkowany komunikat na pustym ekranie: ikona, tytuł, opis i akcje
 /// (np. brak wyników, błąd pobierania).
 class StatusMessage extends StatelessWidget {
@@ -26,11 +29,11 @@ class StatusMessage extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(icon, size: 48, color: scheme.onSurfaceVariant),
-            const SizedBox(height: 16),
+            IconTile(icon, size: 64),
+            const SizedBox(height: 20),
             Text(
               title,
-              style: theme.textTheme.titleMedium,
+              style: AppTheme.serifStyle(24),
               textAlign: TextAlign.center,
             ),
             if (message case final m?) ...[

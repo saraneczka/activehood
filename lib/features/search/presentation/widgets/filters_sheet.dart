@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/theme/app_theme.dart';
 import '../../application/search_providers.dart';
 import '../../domain/class_result.dart';
 
@@ -56,7 +57,6 @@ class _FiltersSheetState extends ConsumerState<FiltersSheet> {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     return SafeArea(
       top: false,
       child: SingleChildScrollView(
@@ -67,9 +67,7 @@ class _FiltersSheetState extends ConsumerState<FiltersSheet> {
           children: [
             Row(
               children: [
-                Expanded(
-                  child: Text('Filtry', style: theme.textTheme.titleLarge),
-                ),
+                Expanded(child: Text('Filtry', style: AppTheme.serifStyle(28))),
                 TextButton(
                   onPressed: _isDefault ? null : _clear,
                   child: const Text('Wyczyść'),
@@ -136,8 +134,16 @@ class _Section extends StatelessWidget {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(title, style: Theme.of(context).textTheme.titleSmall),
-        const SizedBox(height: 8),
+        Text(
+          title,
+          style: const TextStyle(
+            fontSize: 13,
+            fontWeight: FontWeight.w600,
+            letterSpacing: 0.3,
+            color: AppColors.text2,
+          ),
+        ),
+        const SizedBox(height: 10),
         child,
       ],
     ),
