@@ -188,5 +188,6 @@ on conflict (osm_id) do update set
   city     = excluded.city,
   location = excluded.location,
   phone    = excluded.phone,
-  website  = excluded.website
+  website  = case when excluded.website is not distinct from places.website_rejected
+                  then places.website else excluded.website end
 where places.status = 'unclaimed';
