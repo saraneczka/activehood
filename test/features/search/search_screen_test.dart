@@ -472,6 +472,29 @@ void main() {
     expect(find.byType(FilterChip), findsNothing); // bez rzędu rodzajów
   });
 
+  testWidgets('wybrane rodzaje: tylko obiekty z pasującymi zajęciami', (
+    tester,
+  ) async {
+    await _pump(tester, results: [_pool, _studio], saved: _bytom);
+    await tester.tap(find.text('Aktywność'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Taniec'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.textContaining('Pokaż wyniki'));
+    await tester.pumpAndSettle();
+    // cała kategoria: także obiekty bez podanych zajęć
+    expect(find.text('Basen Miejski'), findsOneWidget);
+
+    // pole „Aktywność” pokazuje „Taniec”; w wyszukiwarce jest już rozwinięty
+    await tester.tap(find.text('Taniec'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(CheckboxListTile, 'Zumba'));
+    await tester.tap(find.textContaining('Pokaż wyniki'));
+    await tester.pumpAndSettle();
+    expect(find.text('Studio Om'), findsOneWidget);
+    expect(find.text('Basen Miejski'), findsNothing);
+  });
+
   testWidgets('rodzaj z innej kategorii zaczyna wybór od nowa', (tester) async {
     final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
     await tester.tap(find.text('Aktywność'));

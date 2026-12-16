@@ -6,12 +6,12 @@ import '../data/places_repository.dart';
 import '../domain/place_details.dart';
 import '../domain/place_result.dart';
 
-/// Obiekty na mapę — te same filtry i lokalizacja co lista zajęć.
+/// Obiekty na listę i mapę (te same filtry i lokalizacja).
 final placesResultsProvider = FutureProvider<List<PlaceResult>>((ref) async {
   final filters = ref.watch(searchFiltersProvider);
   final location = await ref.watch(locationControllerProvider.future);
   if (location == null) return const [];
-  return ref
+  final places = await ref
       .watch(placesRepositoryProvider)
       .searchNearby(
         lat: location.lat,
@@ -22,6 +22,11 @@ final placesResultsProvider = FutureProvider<List<PlaceResult>>((ref) async {
         level: filters.level,
         format: filters.format,
       );
+  // Wybrane konkretne rodzaje: tylko obiekty z pasującymi zajęciami
+  // (bez obiektów, które mają jedynie kategorię, a zajęć nie podały).
+  return filters.activityTypeIds.isEmpty
+      ? places
+      : places.where((p) => p.hasClasses).toList();
 });
 
 /// Karta obiektu (dane + pełna oferta zajęć).
