@@ -27,7 +27,10 @@ class PlaceResult {
 
   /// Liczba aktywnych zajęć spełniających bieżące filtry.
   final int classesCount;
-  final double distanceM;
+
+  /// Odległość od wybranej lokalizacji; null, gdy nieznana (np. ulubione
+  /// bez ustalonej lokalizacji).
+  final double? distanceM;
 
   /// Kategorie aktywności obiektu (np. „Taniec”), wg kolejności w filtrze.
   final List<String> categories;
@@ -42,7 +45,7 @@ class PlaceResult {
     phone: m['phone'] as String?,
     website: m['website'] as String?,
     classesCount: (m['classes_count'] as num?)?.toInt() ?? 0,
-    distanceM: (m['distance_m'] as num).toDouble(),
+    distanceM: (m['distance_m'] as num?)?.toDouble(),
     categories: [
       for (final c in (m['categories'] as List<dynamic>? ?? const []))
         c as String,
@@ -60,5 +63,6 @@ class PlaceResult {
     return parts.isEmpty ? null : parts.join(', ');
   }
 
-  String get distanceLabel => formatDistance(distanceM);
+  String? get distanceLabel =>
+      distanceM == null ? null : formatDistance(distanceM!);
 }

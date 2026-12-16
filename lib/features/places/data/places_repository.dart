@@ -41,6 +41,22 @@ class PlacesRepository {
         .toList();
   }
 
+  /// Obiekty po identyfikatorach (ekran „Ulubione”); odległość od
+  /// [lat]/[lng], gdy podane. Ukrytych obiektów baza nie zwraca.
+  Future<List<PlaceResult>> byIds(
+    Set<String> ids, {
+    double? lat,
+    double? lng,
+  }) async {
+    final rows = await _db.rpc(
+      'get_places_by_ids',
+      params: {'p_ids': ids.toList(), 'lat': lat, 'lng': lng},
+    ) as List<dynamic>;
+    return rows
+        .map((r) => PlaceResult.fromMap(r as Map<String, dynamic>))
+        .toList();
+  }
+
   /// Karta obiektu z pełną ofertą zajęć; `null`, gdy obiekt nie istnieje.
   Future<PlaceDetails?> details(String placeId) async {
     final row = await _db.rpc(

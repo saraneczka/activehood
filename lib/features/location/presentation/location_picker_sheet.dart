@@ -8,6 +8,7 @@ import '../domain/user_location.dart';
 Future<void> showLocationPicker(BuildContext context) {
   return showModalBottomSheet<void>(
     context: context,
+    useRootNavigator: true,
     isScrollControlled: true,
     useSafeArea: true,
     showDragHandle: true,

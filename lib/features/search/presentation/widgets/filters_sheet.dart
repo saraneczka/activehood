@@ -8,6 +8,7 @@ import '../../domain/class_result.dart';
 /// do „Pokaż wyniki” — wtedy idzie jedno zapytanie zamiast kilku.
 Future<void> showFiltersSheet(BuildContext context) => showModalBottomSheet(
   context: context,
+  useRootNavigator: true,
   isScrollControlled: true,
   showDragHandle: true,
   useSafeArea: true,

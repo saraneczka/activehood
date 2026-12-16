@@ -1,3 +1,8 @@
+import 'dart:async';
+
+import 'package:activehood/features/auth/data/auth_repository.dart';
+import 'package:activehood/features/favorites/data/favorites_local_store.dart';
+import 'package:activehood/features/favorites/data/favorites_remote.dart';
 import 'package:activehood/core/router/app_router.dart';
 import 'package:activehood/features/location/data/cities_repository.dart';
 import 'package:activehood/features/location/data/location_prefs.dart';
@@ -11,6 +16,7 @@ import 'package:activehood/features/search/domain/class_result.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:supabase_flutter/supabase_flutter.dart' show User;
 
 class _FakePlaces implements PlacesRepository {
   _FakePlaces(this.results, {this.error});
@@ -43,6 +49,16 @@ class _FakePlaces implements PlacesRepository {
     if (error case final e?) throw e;
     return results;
   }
+
+  @override
+  Future<List<PlaceResult>> byIds(
+    Set<String> ids, {
+    double? lat,
+    double? lng,
+  }) async => [
+    for (final p in results)
+      if (ids.contains(p.placeId)) p,
+  ];
 
   final detailsCalls = <String>[];
 
@@ -78,6 +94,74 @@ class _FakePlaces implements PlacesRepository {
           : [],
     });
   }
+}
+
+class _FakeAuth implements AuthRepository {
+  final _changes = StreamController<User?>.broadcast();
+  User? _user;
+  final sentTo = <String>[];
+  bool deleted = false;
+
+  @override
+  User? get currentUser => _user;
+
+  @override
+  Stream<User?> userChanges() => _changes.stream;
+
+  void _set(User? u) {
+    _user = u;
+    _changes.add(u);
+  }
+
+  @override
+  Future<void> sendCode(String email) async => sentTo.add(email.trim());
+
+  @override
+  Future<void> verifyCode(String email, String code) async {
+    if (code != '123456') throw Exception('Invalid token');
+    _set(
+      User(
+        id: 'u1',
+        appMetadata: const {},
+        userMetadata: const {},
+        aud: 'authenticated',
+        createdAt: '2026-12-17',
+        email: email.trim(),
+      ),
+    );
+  }
+
+  @override
+  Future<void> signOut() async => _set(null);
+
+  @override
+  Future<void> deleteAccount() async {
+    deleted = true;
+    _set(null);
+  }
+}
+
+class _FakeFavLocal implements FavoritesLocalStore {
+  Set<String> ids = {};
+
+  @override
+  Future<Set<String>> load() async => {...ids};
+
+  @override
+  Future<void> save(Set<String> ids) async => this.ids = {...ids};
+}
+
+class _FakeFavRemote implements FavoritesRemote {
+  Set<String> ids = {};
+
+  @override
+  Future<Set<String>> fetch() async => {...ids};
+
+  @override
+  Future<void> add(Iterable<String> placeIds) async => ids.addAll(placeIds);
+
+  @override
+  Future<void> remove(String placeId) async => ids.remove(placeId);
 }
 
 class _FakeCatalog implements ClassesRepository {
@@ -180,6 +264,9 @@ class _Deps {
   final _FakePlaces repo;
   final _FakeGps gps;
   final _FakePrefs prefs;
+  final auth = _FakeAuth();
+  final favLocal = _FakeFavLocal();
+  final favRemote = _FakeFavRemote();
 }
 
 Future<_Deps> _pump(
@@ -202,6 +289,9 @@ Future<_Deps> _pump(
         locationServiceProvider.overrideWithValue(deps.gps),
         locationPrefsProvider.overrideWithValue(deps.prefs),
         citiesRepositoryProvider.overrideWithValue(_FakeCities()),
+        authRepositoryProvider.overrideWithValue(deps.auth),
+        favoritesLocalStoreProvider.overrideWithValue(deps.favLocal),
+        favoritesRemoteProvider.overrideWithValue(deps.favRemote),
       ],
       child: MaterialApp.router(routerConfig: createRouter()),
     ),
@@ -226,6 +316,7 @@ Future<void> _applySheet(
 
 void main() {
   layoutTests();
+  favoritesAndAccountTests();
 
   testWidgets('bez zgody i bez zapisu: nie pyta o GPS, prosi o wybór', (
     tester,
@@ -643,4 +734,141 @@ void layoutTests() {
       expect(find.text('Joga poranna'), findsOneWidget);
     });
   }
+}
+
+/// Ulubione (bez konta i z kontem) oraz logowanie kodem z e-maila.
+void favoritesAndAccountTests() {
+  Future<void> openTab(WidgetTester tester, String label) async {
+    await tester.tap(
+      find.descendant(
+        of: find.byType(NavigationBar),
+        matching: find.text(label),
+      ),
+    );
+    await tester.pumpAndSettle();
+  }
+
+  Future<void> signIn(WidgetTester tester, {String code = '123456'}) async {
+    await openTab(tester, 'Konto');
+    await tester.enterText(find.byType(TextField), ' ania@example.com ');
+    await tester.tap(find.text('Wyślij kod'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), code);
+    await tester.tap(find.widgetWithText(FilledButton, 'Zaloguj się'));
+    await tester.pumpAndSettle();
+  }
+
+  testWidgets('bez konta: serduszko na karcie, obiekt w zakładce Ulubione', (
+    tester,
+  ) async {
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
+    await tester.tap(find.text('Studio Om'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Dodaj do ulubionych'));
+    await tester.pumpAndSettle();
+    expect(find.byTooltip('Usuń z ulubionych'), findsOneWidget);
+    expect(d.favLocal.ids, {'Studio Om'});
+    expect(d.favRemote.ids, isEmpty); // bez konta nic nie idzie do bazy
+
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    // na liście: serduszko przy nazwie
+    expect(find.byIcon(Icons.favorite), findsOneWidget);
+
+    await openTab(tester, 'Ulubione');
+    expect(find.text('Studio Om'), findsOneWidget);
+    expect(find.text('Basen Miejski'), findsNothing);
+    expect(find.textContaining('zapisane na tym telefonie'), findsOneWidget);
+  });
+
+  testWidgets('pusta lista ulubionych: podpowiedź', (tester) async {
+    await _pump(tester, results: [_pool], saved: _bytom);
+    await openTab(tester, 'Ulubione');
+    expect(find.text('Nie masz jeszcze ulubionych'), findsOneWidget);
+  });
+
+  testWidgets('logowanie kodem łączy ulubione z telefonu i z konta', (
+    tester,
+  ) async {
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
+    d.favLocal.ids = {'Studio Om'};
+    d.favRemote.ids = {'Basen Miejski'};
+
+    await signIn(tester);
+    expect(d.auth.sentTo, ['ania@example.com']);
+    expect(find.text('ania@example.com'), findsOneWidget);
+    expect(find.text('Wyloguj się'), findsOneWidget);
+
+    await openTab(tester, 'Ulubione');
+    expect(find.text('Studio Om'), findsOneWidget);
+    expect(find.text('Basen Miejski'), findsOneWidget);
+    expect(d.favRemote.ids, {'Studio Om', 'Basen Miejski'});
+    expect(d.favLocal.ids, {'Studio Om', 'Basen Miejski'});
+    expect(find.textContaining('zapisane na tym telefonie'), findsNothing);
+
+    // zalogowany: usunięcie z ulubionych trafia też do bazy
+    await tester.tap(find.text('Basen Miejski'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Usuń z ulubionych'));
+    await tester.pumpAndSettle();
+    expect(d.favRemote.ids, {'Studio Om'});
+  });
+
+  testWidgets('zły kod i zły e-mail: komunikaty, bez logowania', (
+    tester,
+  ) async {
+    final d = await _pump(tester, results: [_pool], saved: _bytom);
+    await openTab(tester, 'Konto');
+    await tester.enterText(find.byType(TextField), 'ania@');
+    await tester.tap(find.text('Wyślij kod'));
+    await tester.pumpAndSettle();
+    expect(find.text('Wpisz poprawny adres e-mail.'), findsOneWidget);
+    expect(d.auth.sentTo, isEmpty);
+
+    await tester.enterText(find.byType(TextField), 'ania@example.com');
+    await tester.tap(find.text('Wyślij kod'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), '12');
+    await tester.tap(find.widgetWithText(FilledButton, 'Zaloguj się'));
+    await tester.pumpAndSettle();
+    expect(find.text('Kod ma 6 cyfr.'), findsOneWidget);
+
+    await tester.enterText(find.byType(TextField), '999999');
+    await tester.tap(find.widgetWithText(FilledButton, 'Zaloguj się'));
+    await tester.pumpAndSettle();
+    expect(d.auth.currentUser, isNull);
+    expect(find.text('Wyloguj się'), findsNothing);
+  });
+
+  testWidgets('wylogowanie czyści ulubione z telefonu', (tester) async {
+    final d = await _pump(tester, results: [_pool, _studio], saved: _bytom);
+    d.favRemote.ids = {'Studio Om'};
+    await signIn(tester);
+    expect(d.favLocal.ids, {'Studio Om'});
+
+    await tester.tap(find.text('Wyloguj się'));
+    await tester.pumpAndSettle();
+    expect(find.text('Wyślij kod'), findsOneWidget);
+    expect(d.favLocal.ids, isEmpty);
+    expect(d.favRemote.ids, {'Studio Om'}); // na koncie zostają
+  });
+
+  testWidgets('usunięcie konta wymaga potwierdzenia', (tester) async {
+    final d = await _pump(tester, results: [_pool], saved: _bytom);
+    await signIn(tester);
+
+    await tester.tap(find.text('Usuń konto'));
+    await tester.pumpAndSettle();
+    expect(find.text('Usunąć konto?'), findsOneWidget);
+    await tester.tap(find.text('Anuluj'));
+    await tester.pumpAndSettle();
+    expect(d.auth.deleted, isFalse);
+
+    await tester.tap(find.text('Usuń konto'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(TextButton, 'Usuń konto'));
+    await tester.pumpAndSettle();
+    expect(d.auth.deleted, isTrue);
+    expect(find.text('Wyślij kod'), findsOneWidget);
+  });
 }

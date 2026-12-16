@@ -5,12 +5,14 @@ import '../../../core/router/app_router.dart';
 import '../../../core/text/plural_pl.dart';
 import '../../../core/widgets/info_tag.dart';
 import '../../../core/utils/external_links.dart';
+import '../../favorites/presentation/favorite_button.dart';
 import '../domain/place_result.dart';
 
 /// Krótka karta obiektu po kliknięciu znacznika na mapie.
 Future<void> showPlaceSheet(BuildContext context, PlaceResult place) =>
     showModalBottomSheet<void>(
       context: context,
+      useRootNavigator: true,
       showDragHandle: true,
       builder: (_) => _PlaceSheet(place),
     );
@@ -43,13 +45,20 @@ class _PlaceSheet extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              place.name.isEmpty ? 'Obiekt sportowy' : place.name,
-              style: theme.textTheme.titleLarge,
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    place.name.isEmpty ? 'Obiekt sportowy' : place.name,
+                    style: theme.textTheme.titleLarge,
+                  ),
+                ),
+                FavoriteButton(place.placeId),
+              ],
             ),
             const SizedBox(height: 4),
             Text(
-              [?place.fullAddress, place.distanceLabel].join(' · '),
+              [?place.fullAddress, ?place.distanceLabel].join(' · '),
               style: theme.textTheme.bodyMedium?.copyWith(
                 color: scheme.onSurfaceVariant,
               ),

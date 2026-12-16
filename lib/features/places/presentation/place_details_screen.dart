@@ -8,6 +8,7 @@ import '../../../core/text/plural_pl.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/utils/external_links.dart';
 import '../../../core/widgets/info_tag.dart';
+import '../../favorites/presentation/favorite_button.dart';
 import '../../search/domain/class_result.dart' show formatLabels, levelLabels;
 import '../application/places_providers.dart';
 import '../domain/place_details.dart';
@@ -30,7 +31,10 @@ class PlaceDetailsScreen extends ConsumerWidget {
     final title = details.value?.displayName ?? preview?.name ?? '';
 
     return Scaffold(
-      appBar: AppBar(title: Text(title, overflow: TextOverflow.ellipsis)),
+      appBar: AppBar(
+        title: Text(title, overflow: TextOverflow.ellipsis),
+        actions: [FavoriteButton(placeId), const SizedBox(width: 4)],
+      ),
       body: switch (details) {
         AsyncData(value: final d?) => _Body(
           d,

@@ -9,6 +9,7 @@ import 'category_icons.dart';
 Future<void> showActivityPicker(BuildContext context) {
   return showModalBottomSheet<void>(
     context: context,
+    useRootNavigator: true,
     isScrollControlled: true,
     useSafeArea: true,
     showDragHandle: true,
